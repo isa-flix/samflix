@@ -198,7 +198,16 @@ let movies = [
 	
 /* ---------------- Movies ---------------- */
 	
-{
+	{ 
+		"id": "8698",
+		"title": "The League of Extraordinary Gentlemen (2003)",
+		"img": "https://www.themoviedb.org/t/p/w1280/kdAuVFP63XXxnb983ry2pLCKd9S.jpg",
+		"category": "Movie",
+		"newAddition": true
+	},
+
+	
+	{
 		"id": "1185344", 		"title": "The Beast (2026)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/ocg5JfJP19fodcv5uQUApkmZMdI.jpg",
 		"category": "Movie"
