@@ -503,8 +503,19 @@ let seriesList = [
   /***********************************************************************
   Sci-Fi
   *************************************************************************/
+{
+        id: "blade-runner-2099 ",
+        title: "Blade Runner 2099 (2026)",
+   category: "Sci-Fi",
+        img: "https://www.themoviedb.org/t/p/w1280/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+        tmdb_id: "171802",
+        seasons: [
+                { season: 1, episodes: 8 }
+        ]
+    },
 
 
+  
  {
         id: "the-handmaids-tale",
         title: "The Handmaid's Tale 2017",
