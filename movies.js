@@ -431,6 +431,43 @@ let movies = [
 		"set": "Dune"
 	},
 			
+	/* ---------------- X-Men ---------------- */
+
+
+		{ "id": "36657", "title": "X-Men (2000)",
+		 "img": "https://www.themoviedb.org/t/p/w1280/yB6Tui7DU82jRwusjgG00kdV0pM.jpg", "category": "BoxSet", "set": "X-Men" },
+		{ "id": "36658", "title": "X2 (2003)",
+		 "img": "https://www.themoviedb.org/t/p/w1280/bst4alFUXCxISwdRUKSMhhkrX1M.jpg", "category": "BoxSet", "set": "X-Men" },
+		{ "id": "36668", "title": "X-Men: The Last Stand (2006)",
+		 "img": "https://www.themoviedb.org/t/p/w1280/rjTCsb3Zn2QelefR48I9ueRnOxa.jpg", "category": "BoxSet", "set": "X-Men" },
+		{ "id": "2080", "title": "X-Men Origins: Wolverine (2009)",
+		 "img": "https://www.themoviedb.org/t/p/w1280/yj8LbTju1p7CUJg7US2unSBk33s.jpg", "category": "BoxSet", "set": "X-Men" },
+		{ "id": "49538", "title": "X-Men: First Class (2011)",
+		 "img": "https://www.themoviedb.org/t/p/w1280/hNEokmUke0dazoBhttFN0o3L7Xv.jpg", "category": "BoxSet", "set": "X-Men" },
+		{ "id": "76170", "title": "The Wolverine (2013)",
+		 "img": "https://www.themoviedb.org/t/p/w1280/sCmwhWMMNStxkKi078eEx1CpyB8.jpg", "category": "BoxSet", "set": "X-Men" },
+		{ "id": "127585", "title": "X-Men: Days of Future Past (2014)",
+		 "img": "https://www.themoviedb.org/t/p/w1280/tYfijzolzgoMOtegh1Y7j2Enorg.jpg", "category": "BoxSet", "set": "X-Men" },
+		{ "id": "293660", "title": "Deadpool (2016)",
+		 "img": "https://www.themoviedb.org/t/p/w1280/3E53WEZJqP6aM84D8CckXx4pIHw.jpg", "category": "BoxSet", "set": "X-Men" },
+		{ "id": "246655", "title": "X-Men: Apocalypse (2016)",
+		 "img": "https://www.themoviedb.org/t/p/w1280/ikA8UhYdTGpqbatFa93nIf6noSr.jpg", "category": "BoxSet", "set": "X-Men" },
+		{ "id": "263115", "title": "Logan (2017)",
+		 "img": "https://www.themoviedb.org/t/p/w1280/fnbjcRDYn6YviCcePDnGdyAkYsB.jpg", "category": "BoxSet", "set": "X-Men" },
+		{ "id": "383498", "title": "Deadpool 2 (2018)",
+		 "img": "https://www.themoviedb.org/t/p/w1280/gyfPKfFYcVW54MoqhYlwwDDIfJR.jpg", "category": "BoxSet", "set": "X-Men" },
+		{ "id": "320288", "title": "Dark Phoenix (2019)",
+		 "img": "https://www.themoviedb.org/t/p/w1280/cCTJPelKGLhALq3r51A9uMonxKj.jpg", "category": "BoxSet", "set": "X-Men" },
+		{ "id": "340102", "title": "The New Mutants (2020)",
+		 "img": "https://www.themoviedb.org/t/p/w1280/xiDGcXJTvu1lazFRYip6g1eLt9c.jpg", "category": "BoxSet", "set": "X-Men" },
+		{ "id": "533535", "title": "Deadpool & Wolverine (2024)",
+		 "img": "https://www.themoviedb.org/t/p/w1280/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg", "category": "BoxSet", "set": "X-Men" },
+	
+		
+	
+	
+	
+	
 	/*-------------Expandables---------------------*/
 	{
 		"id": "27578",
