@@ -62,7 +62,7 @@ let movies = [
 		"title": "The Wild Robot (2024)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg",
 		"category": "Kids",
-		"newAddition": true
+		"newAddition": false
 	},
 
 	{ 
@@ -203,7 +203,7 @@ let movies = [
 		"title": "The League of Extraordinary Gentlemen (2003)",
 		"img": "https://www.themoviedb.org/t/p/w1280/kdAuVFP63XXxnb983ry2pLCKd9S.jpg",
 		"category": "Movie",
-		"newAddition": true
+		"newAddition": false
 	},
 
 	
@@ -360,7 +360,7 @@ let movies = [
 	{
 		"id": "801688", "title": "Kalki 2898-AD (2024)",
 	 	"img": "https://www.themoviedb.org/t/p/w1280/zNE88KjSX2nDSWjdsNqeIFGAXo8.jpg",
-	 	"newAddition": true,
+	 	"newAddition": false,
 		"category": "Indian Movies"
 	},
 
@@ -461,7 +461,8 @@ let movies = [
 		{ "id": "340102", "title": "The New Mutants (2020)",
 		 "img": "https://www.themoviedb.org/t/p/w1280/xiDGcXJTvu1lazFRYip6g1eLt9c.jpg", "category": "BoxSet", "set": "X-Men" },
 		{ "id": "533535", "title": "Deadpool & Wolverine (2024)",
-		 "img": "https://www.themoviedb.org/t/p/w1280/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg", "category": "BoxSet", "set": "X-Men" },
+		 "img": "https://www.themoviedb.org/t/p/w1280/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg", "category": "BoxSet", "set": "X-Men"
+			 "newAddition": true },
 	
 		
 	
