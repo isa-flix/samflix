@@ -461,7 +461,7 @@ let movies = [
 		{ "id": "340102", "title": "The New Mutants (2020)",
 		 "img": "https://www.themoviedb.org/t/p/w1280/xiDGcXJTvu1lazFRYip6g1eLt9c.jpg", "category": "BoxSet", "set": "X-Men" },
 		{ "id": "533535", "title": "Deadpool & Wolverine (2024)",
-		 "img": "https://www.themoviedb.org/t/p/w1280/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg", "category": "BoxSet", "set": "X-Men"
+		 "img": "https://www.themoviedb.org/t/p/w1280/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg", "category": "BoxSet", "set": "X-Men",
 			 "newAddition": true },
 	
 		
