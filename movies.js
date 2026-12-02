@@ -88,7 +88,7 @@ let movies = [
 		"title": "Hexed (2026)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
 		"category": "Kids",
-		"newAddition": true
+		"newAddition": false
 	},
 	
 	{ 
