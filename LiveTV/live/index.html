@@ -11,7 +11,7 @@
       --bg-panel: #131722;
       --bg-card: #1a202e;
       --bg-card-hover: #232b3e;
-      --accent: #e50914; /* Cinema Red */
+      --accent: #e50914;
       --accent-glow: rgba(229, 9, 20, 0.35);
       --text-main: #f3f4f6;
       --text-muted: #9ca3af;
@@ -89,6 +89,50 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .controls-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    /* Custom Styled Dropdown */
+    .select-wrapper {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .playlist-select {
+      appearance: none;
+      background-color: var(--bg-card);
+      color: var(--text-main);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 40px 10px 16px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      cursor: pointer;
+      min-width: 220px;
+      transition: border-color 0.2s, background-color 0.2s;
+    }
+
+    .playlist-select:hover, .playlist-select:focus {
+      outline: none;
+      border-color: var(--accent);
+      background-color: var(--bg-card-hover);
+    }
+
+    .select-wrapper::after {
+      content: "▼";
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      position: absolute;
+      right: 14px;
+      pointer-events: none;
     }
 
     .status-badge {
@@ -97,7 +141,7 @@
       gap: 8px;
       background: rgba(16, 185, 129, 0.12);
       color: #34d399;
-      padding: 6px 14px;
+      padding: 8px 14px;
       border-radius: 999px;
       font-size: 0.85rem;
       font-weight: 500;
@@ -116,7 +160,7 @@
     .player-stage {
       width: 100%;
       aspect-ratio: 16 / 9;
-      max-height: 460px;
+      max-height: 440px;
       background: radial-gradient(circle at center, #1c2230 0%, #090b10 100%);
       border-radius: 16px;
       border: 1px solid var(--border);
@@ -132,17 +176,35 @@
     .player-stage h2 { font-size: 1.25rem; margin-bottom: 8px; }
     .player-stage p { color: var(--text-muted); font-size: 0.95rem; }
 
-    /* Playlists & Channels Grid */
+    /* Section Header & Search */
     .section-header {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 12px;
+      margin-bottom: 16px;
+      gap: 16px;
+      flex-wrap: wrap;
     }
 
+    .search-input {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 14px;
+      color: var(--text-main);
+      font-size: 0.9rem;
+      width: 240px;
+    }
+
+    .search-input:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    /* Channels Grid */
     .channel-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
       gap: 16px;
     }
 
@@ -151,19 +213,51 @@
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 16px;
-      transition: transform 0.2s ease, background 0.2s ease;
+      transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
       cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 12px;
     }
 
     .channel-card:hover {
-      transform: translateY(-3px);
+      transform: translateY(-2px);
       background: var(--bg-card-hover);
       border-color: rgba(255, 255, 255, 0.2);
     }
 
-    /* Skeleton Shimmer for Loading State */
+    .channel-card.playing {
+      border-color: var(--accent);
+      background: rgba(229, 9, 20, 0.12);
+    }
+
+    .channel-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      background: var(--bg-panel);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .channel-info h4 {
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .channel-info span {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    /* Skeleton Shimmer */
     .skeleton {
-      height: 76px;
+      height: 74px;
       border-radius: 12px;
       background: linear-gradient(90deg, var(--bg-card) 25%, #242c3f 50%, var(--bg-card) 75%);
       background-size: 200% 100%;
@@ -191,29 +285,82 @@
   <main class="main">
     <header class="topbar">
       <h1>Live TV</h1>
-      <div class="status-badge">
-        <span class="status-dot"></span> Ready
+      
+      <div class="controls-group">
+        <!-- Playlist Dropdown -->
+        <div class="select-wrapper">
+          <select id="playlistSelect" class="playlist-select">
+            <option value="" disabled selected>Select a playlist...</option>
+            <option value="sports">Sports & Live Events</option>
+            <option value="news">24/7 World News</option>
+            <option value="entertainment">Movies & Entertainment</option>
+            <option value="kids">Kids & Family</option>
+          </select>
+        </div>
+
+        <div class="status-badge">
+          <span class="status-dot"></span> <span id="statusText">Ready</span>
+        </div>
       </div>
     </header>
 
-    <section class="player-stage">
+    <section class="player-stage" id="playerStage">
       <h2>Select a channel to start watching</h2>
-      <p>Choose a playlist or channel below to launch the live stream</p>
+      <p>Pick a playlist from the top dropdown to load its channels</p>
     </section>
 
     <section>
       <div class="section-header">
-        <h3>Channels</h3>
-        <span style="color: var(--text-muted); font-size: 0.85rem;">Loading playlists...</span>
+        <h3 id="playlistTitle">Channels</h3>
+        <input type="text" id="channelSearch" class="search-input" placeholder="Filter channels..." disabled />
       </div>
-      <div class="channel-grid">
-        <div class="skeleton"></div>
-        <div class="skeleton"></div>
-        <div class="skeleton"></div>
-        <div class="skeleton"></div>
+      
+      <div class="channel-grid" id="channelGrid">
+        <!-- Initial empty prompt before a playlist is chosen -->
+        <p style="color: var(--text-muted); grid-column: 1 / -1;">
+          No playlist selected. Choose one above to load channels quickly.
+        </p>
       </div>
     </section>
   </main>
 
-</body>
-</html>
+  <script>
+    const playlistSelect = document.getElementById('playlistSelect');
+    const channelGrid = document.getElementById('channelGrid');
+    const channelSearch = document.getElementById('channelSearch');
+    const playlistTitle = document.getElementById('playlistTitle');
+    const statusText = document.getElementById('statusText');
+    const playerStage = document.getElementById('playerStage');
+
+    let currentChannels = [];
+
+    // Example on-demand loader — replace simulated timeout with your actual fetch() / M3U parser
+    playlistSelect.addEventListener('change', async (e) => {
+      const playlistId = e.target.value;
+      const playlistName = e.target.options[e.target.selectedIndex].text;
+
+      playlistTitle.textContent = playlistName;
+      statusText.textContent = 'Loading...';
+      channelSearch.disabled = true;
+      channelSearch.value = '';
+
+      // Show skeleton loaders ONLY while fetching this single playlist
+      channelGrid.innerHTML = Array(6).fill('<div class="skeleton"></div>').join('');
+
+      // Simulate network fetch for a single playlist
+      setTimeout(() => {
+        currentChannels = [
+          { name: `${playlistName} HD 1`, group: '1080p • Live' },
+          { name: `${playlistName} HD 2`, group: '1080p • Live' },
+          { name: `${playlistName} Plus`, group: '720p • Live' },
+          { name: `${playlistName} Extra`, group: '1080p • Live' }
+        ];
+
+        renderChannels(currentChannels);
+        statusText.textContent = 'Ready';
+        channelSearch.disabled = false;
+      }, 450);
+    });
+
+    function renderChannels(list) {
+      if (!list.length) {
