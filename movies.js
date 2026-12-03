@@ -903,7 +903,7 @@ let movies = [
 	 	"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/6WxhEvFsauuACfv8HyoVX6mZKFj.jpg", 
 	 	"category": "BoxSet", "set": "Final Destination" },
 
-	/*-------------American Pie ---------------------*/
+	/*-------------American Pie ---------------------
 	{
 		"id": "2105",		"title": "American Pie (1999)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/5P68by2Thn8wHAziyWGEw2O7hco.jpg",
