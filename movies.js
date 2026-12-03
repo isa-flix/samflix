@@ -197,6 +197,14 @@ let movies = [
 	},
 	
 /* ---------------- Movies ---------------- */
+	{ 
+		"id": "262500",
+		"title": "Insurgent (2015)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/dP5Fb6YRfzmCQtRbHOr2kO7tJW9.jpg",
+		"category": "Movie",
+		"newAddition": true
+	},
+
 	
 	{ 
 		"id": "8698",
