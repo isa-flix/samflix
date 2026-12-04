@@ -418,22 +418,22 @@ let movies = [
 
 		{ "id": "771", "title": "Home Alone (1990)",
 		 "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
-		 "category": "BoxSet", "set": "Home Alone" },
+		 "newAddition": false, "category": "BoxSet", "set": "Home Alone" },
 		{ "id": "772", "title": "Home Alone 2: Lost in New York (1992)",
 		 "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg",
-		 "category": "BoxSet", "set": "Home Alone" },
+		 "newAddition": false, "category": "BoxSet", "set": "Home Alone" },
 		{ "id": "9714", "title": "Home Alone 3 (1997)",
 		 "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/6uOadrCfle0n2LOOxHbgWEdnrm2.jpg",
-		 "category": "BoxSet", "set": "Home Alone" },
+		 "newAddition": false, "category": "BoxSet", "set": "Home Alone" },
 		{ "id": "12536", "title": "Home Alone 4 (2002)",
 		 "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/qRktvMOO2QaCL7gvNyvZDoxPOZj.jpg",
-		 "category": "BoxSet", "set": "Home Alone" },
+		 "newAddition": false, "category": "BoxSet", "set": "Home Alone" },
 		{ "id": "134375", "title": "Home Alone: The Holiday Heist (2012)",
 		 "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/aP6NPJeiv30d82lZF1baZ3qRBcZ.jpg",
-		 "category": "BoxSet", "set": "Home Alone" },
+		 "newAddition": true, "category": "BoxSet", "set": "Home Alone" },
 		{ "id": "654974", "title": "Home Sweet Home Alone (2021)",
 		 "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/fP3VvqUjEBjawxZHL4sYCq2ZdJD.jpg",
-		 "category": "BoxSet", "set": "Home Alone" },
+		 "newAddition": false, "category": "BoxSet", "set": "Home Alone" },
 		
 
 	
