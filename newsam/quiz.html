@@ -3,11 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Midterm Multiple Choice Quiz</title>
+<title>Islamic Studies MCQ Quiz (91 Questions)</title>
 <style>
   :root {
     --primary: #1b5e20;
     --primary-light: #e8f5e9;
+    --accent: #0d47a1;
     --bg: #f4f6f8;
     --card-bg: #ffffff;
     --text: #1f2937;
@@ -262,7 +263,7 @@
 <body>
 
 <header>
-  <h1>Midterm Multiple Choice Quiz</h1>
+  <h1>Islamic Studies Multiple Choice Quiz</h1>
   <p>Holy Quran &bull; Salat and Prayers &bull; Religious Knowledge (91 Questions)</p>
 </header>
 
@@ -297,6 +298,7 @@
 
 <script>
 const quizData = [
+  // Holy Quran (1-28)
   { id: 1, category: "Holy Quran", q: "Which time is especially recommended for reading?", options: { A: "Dawn, after Fajr.", B: "Only sunset.", C: "Only midnight." }, answer: "A" },
   { id: 2, category: "Holy Quran", q: "What should you check before continuing after a verse-ending sign?", options: { A: "Only whether the next verse is long.", B: "Whether you stopped and how the next word begins.", C: "Only how many pages remain in the book." }, answer: "B" },
   { id: 3, category: "Holy Quran", q: "When restarting at a word with Shaddah, should the initial doubling be carried over from a previous word?", options: { A: "Yes; always carry the previous word's connection over.", B: "Yes; add a new doubled consonant before the word.", C: "No; follow the restart rule rather than importing the preceding connection." }, answer: "C" },
@@ -313,8 +315,227 @@ const quizData = [
   { id: 14, category: "Holy Quran", q: "What instruction is attached to <span class='arabic'>لا</span>?", options: { A: "Stop", B: "Pause", C: "Do not stop" }, answer: "C" },
   { id: 15, category: "Holy Quran", q: "What instruction is attached to <span class='arabic'>ز</span>?", options: { A: "Do not stop", B: "Stop", C: "Pause" }, answer: "A" },
   { id: 16, category: "Holy Quran", q: "Why does a reader seek Allah's protection before Quran reading?", options: { A: "To understand correctly and act on the guidance without distraction or wrongdoing.", B: "To avoid thinking about the meaning of the words.", C: "To replace accurate reading with guessing." }, answer: "A" },
+{ id: 17, category: "Holy Quran", q: "What kinds of cleanliness are encouraged before Quran reading?", options: { A: "Only physical appearance, with no concern for intention.", B: "Physical cleanliness and sincerity of heart.", C: "Only expensive clothing and a decorated room." }, answer: "B" },
+{ id: 18, category: "Holy Quran", q: "Is Quran reading restricted to one hour of the day?", options: { A: "Yes; reading is permitted only at sunrise.", B: "Yes; reading is permitted only during a journey.", C: "No; any convenient time is permitted." }, answer: "C" },
+{ id: 19, category: "Holy Quran", q: "How should a person listen when the Quran is being recited?", options: { A: "Attentively and quietly.", B: "Interrupt whenever a familiar word is heard.", C: "Speak about unrelated matters while the reader continues." }, answer: "A" },
+{ id: 20, category: "Holy Quran", q: "Why should Quran reading be slow and thoughtful?", options: { A: "To make a page look more difficult than it is.", B: "To improve accurate reading and understanding instead of rushing.", C: "To finish without considering pronunciation or meaning." }, answer: "B" },
+{ id: 21, category: "Holy Quran", q: "Should learning the Quran stop at understanding its words?", options: { A: "Yes; applying the teaching is unrelated to learning it.", B: "Yes; conduct matters only before a person learns to read.", C: "No; the reader should also act on its teaching." }, answer: "C" },
+{ id: 22, category: "Holy Quran", q: "What should you do when distracted during Quran reading?", options: { A: "Refocus attention and seek to understand the passage carefully.", B: "Keep reading faster without noticing what is said.", C: "Treat every distracting thought as the passage's meaning." }, answer: "A" },
+{ id: 23, category: "Holy Quran", q: "What are Rumuz-i-Auqaf?", options: { A: "Signs that guide stopping, pausing and continuing in Quran reading.", B: "Names of the five daily prayers.", C: "The names of Quranic chapters." }, answer: "A" },
+{ id: 24, category: "Holy Quran", q: "Why is every punctuation or stopping sign not treated identically?", options: { A: "The signs affect only the decoration of the page.", B: "Different signs give different instructions to preserve proper reading.", C: "Every sign commands exactly the same length of stop." }, answer: "B" },
+{ id: 25, category: "Holy Quran", q: "A Quran reading chart says one MUST stop at a sign. What should the learner do?", options: { A: "Continue without noticing the sign.", B: "Make the required stop before continuing.", C: "Treat stopping as entirely optional." }, answer: "B" },
+{ id: 26, category: "Holy Quran", q: "What does a sign in the 'may or may not stop' category allow?", options: { A: "Only a compulsory stop.", B: "Only continuing, with no permission to stop.", C: "Either stopping or continuing according to the taught rule." }, answer: "C" },
+{ id: 27, category: "Holy Quran", q: "How does 'one should NOT stop' differ from 'one MUST stop'?", options: { A: "The two categories give opposite instructions about stopping there.", B: "Both categories require a complete stop.", C: "Neither category concerns reading aloud." }, answer: "A" },
+{ id: 28, category: "Holy Quran", q: "A pupil cannot remember what a stopping sign means. What is the useful reference one can use to remember?", options: { A: "The title of an unrelated history story.", B: "The Rumuz-i-Auqaf chart and the teacher's reading model.", C: "The size of the page number." }, answer: "B" },
+// Salat and Prayers (29-34)
+{ id: 29, category: "Salat and Prayers", q: "What quality of Allah is praised during Ruku?", options: { A: "His need for food and rest.", B: "His greatness.", C: "His dependence on human help." }, answer: "B" },
+{ id: 30, category: "Salat and Prayers", q: "What does Tasmee express?", options: { A: "That only the Imam's voice can be heard by Allah.", B: "That praise has no place in Salat.", C: "Allah hears the person who praises Him." }, answer: "C" },
+{ id: 31, category: "Salat and Prayers", q: "What does Tahmeed offer to Allah?", options: { A: "Abundant, pure and blessed praise.", B: "A demand for praise from the congregation.", C: "A description of the next prayer's time." }, answer: "A" },
+{ id: 32, category: "Salat and Prayers", q: "What quality of Allah is praised in Sajdah?", options: { A: "His dependence on the worshippers' wealth.", B: "His being the Most High.", C: "His need to be protected from harm." }, answer: "B" },
+{ id: 33, category: "Salat and Prayers", q: "Name two requests in the prayer between Sajdahs.", options: { A: "Wealth without responsibility and power over others.", B: "Praise from classmates and victory in every argument.", C: "Forgiveness, mercy, guidance, wellbeing, making good shortcomings, provision or being raised in status." }, answer: "C" },
+{ id: 34, category: "Salat and Prayers", q: "Why should the meaning of a posture's recitation be understood?", options: { A: "It helps the worshipper connect the action with sincere praise or prayer.", B: "It allows the worshipper to ignore the recitation.", C: "It replaces the need to perform the prayer properly." }, answer: "A" },
+// Religious Knowledge (35-91)
+{ id: 35, category: "Religious Knowledge", q: "What does Al-Khaliq mean?", options: { A: "The messenger.", B: "The student.", C: "The Creator." }, answer: "C" },
+{ id: 36, category: "Religious Knowledge", q: "What does Al-Bariu mean?", options: { A: "The Maker.", B: "The merchant.", C: "The emperor." }, answer: "A" },
+{ id: 37, category: "Religious Knowledge", q: "What does Al-Musawwir mean?", options: { A: "The prisoner.", B: "The caller to prayer.", C: "The Fashioner." }, answer: "C" },
+{ id: 38, category: "Religious Knowledge", q: "How should you make room when a gathering is crowded?", options: { A: "Sit considerately and allow space for others.", B: "Spread out so others cannot sit.", C: "Move someone else's belongings without care." }, answer: "A" },
+{ id: 39, category: "Religious Knowledge", q: "Should you demand that another person surrender a seat for you?", options: { A: "Only when a friend asks.", B: "No.", C: "Yes, if you prefer it." }, answer: "B" },
+{ id: 40, category: "Religious Knowledge", q: "What should happen when a person temporarily leaves a seat intending to return?", options: { A: "Their place should always be taken immediately.", B: "Their belongings should be hidden.", C: "Their place should be respected." }, answer: "C" },
+{ id: 41, category: "Religious Knowledge", q: "Why should private whispering be avoided during an address?", options: { A: "It distracts the speakers and other listeners.", B: "It helps every listener hear better.", C: "It is always more respectful than listening." }, answer: "A" },
+{ id: 42, category: "Religious Knowledge", q: "What should you do if you must leave a formal meeting early?", options: { A: "Interrupt the speaker to discuss another topic.", B: "Seek permission from the person chairing it.", C: "Leave noisily without considering the meeting." }, answer: "B" },
+{ id: 43, category: "Religious Knowledge", q: "How should you respond if someone makes an embarrassing mistake in a gathering?", options: { A: "Make the mistake the subject of a joke.", B: "Encourage others to mock the person.", C: "Avoid mockery and preserve their dignity." }, answer: "C" },
+{ id: 44, category: "Religious Knowledge", q: "How does resolving one issue before raising another help a meeting?", options: { A: "It keeps discussion clear and purposeful.", B: "It ensures nobody needs to listen.", C: "It makes every issue more confusing." }, answer: "A" },
+{ id: 45, category: "Religious Knowledge", q: "What is advised if sacred beliefs are being ridiculed in a gathering?", options: { A: "Start a fight with the people present.", B: "Leave respectfully unless the discussion changes.", C: "Join in the ridicule." }, answer: "B" },
+{ id: 46, category: "Religious Knowledge", q: "What mosque did the Prophet establish in Medina?", options: { A: "Masjid an-Nabawi.", B: "The Ka'bah.", C: "Al-Azhar." }, answer: "A" },
+{ id: 47, category: "Religious Knowledge", q: "Who were the Ansar?", options: { A: "The army of Pharaoh.", B: "The Helpers in Medina.", C: "The emigrants from Mecca." }, answer: "B" },
+{ id: 48, category: "Religious Knowledge", q: "Who were the Muhajirun?", options: { A: "The rulers of Abyssinia.", B: "The people of Ur.", C: "The emigrants from Mecca." }, answer: "C" },
+{ id: 49, category: "Religious Knowledge", q: "Who delivered the first Adhan?", options: { A: "Pharaoh.", B: "Hadrat Bilal.", C: "Hadrat Abu Lahab." }, answer: "B" },
+{ id: 50, category: "Religious Knowledge", q: "How many Muslims took part in the Battle of Badr?", options: { A: "1000.", B: "3000.", C: "313." }, answer: "C" },
+{ id: 51, category: "Religious Knowledge", q: "Who led the Meccan army at Badr?", options: { A: "Hadrat Abu Jahl.", B: "Hadrat Bilal.", C: "Salman Farsi." }, answer: "A" },
+{ id: 52, category: "Religious Knowledge", q: "Who led the Meccan force at Uhud?", options: { A: "Bilal.", B: "Abu Sufyan.", C: "Abu Bakr." }, answer: "B" },
+{ id: 53, category: "Religious Knowledge", q: "What does Khandaq mean?", options: { A: "Mountain.", B: "Ditch or trench.", C: "Treaty." }, answer: "B" },
+{ id: 54, category: "Religious Knowledge", q: "Who advised digging the defensive trench?", options: { A: "Abu Jahl.", B: "Negus.", C: "Salman Farsi." }, answer: "C" },
+{ id: 55, category: "Religious Knowledge", q: "How is Allah's creation contrasted with a child's art project?", options: { A: "There is no distinction between Allah's creation and a craft project.", B: "A child uses existing materials; Allah is not dependent on supplies or tools.", C: "Human art uses no materials while Allah needs tools." }, answer: "B" },
+{ id: 56, category: "Religious Knowledge", q: "Allah: Al-Khaliq: Why should a person value their own existence?", options: { A: "Only people with unusual talents deserve to exist.", B: "Their value depends entirely on praise from other people.", C: "They are part of Allah's intentional creation." }, answer: "C" },
+{ id: 57, category: "Religious Knowledge", q: "How can observing a tree or a galaxy encourage reflection?", options: { A: "It reminds a person of Allah's creative power.", B: "That nature has no features worth observing.", C: "That only things made by people deserve attention." }, answer: "A" },
+{ id: 58, category: "Religious Knowledge", q: "Allah: Al-Bariu: What natural pattern illustrates order?", options: { A: "The order in which friends choose games at break time.", B: "The sequence of seasons or the cycle of day and night.", C: "The random order of a shuffled deck of cards." }, answer: "B" },
+{ id: 59, category: "Religious Knowledge", q: "How can examining a bird's beak help a pupil reflect on creation?", options: { A: "It proves every bird must eat in exactly the same way.", B: "It shows that the beak has no connection with feeding.", C: "It shows how a structure suits a purpose." }, answer: "C" },
+{ id: 60, category: "Religious Knowledge", q: "Allah: Al-Bariu: Why is a fly's wings compared with an eagle's wings?", options: { A: "To reflect on different forms suited to different purposes.", B: "To show that one kind of wing is useless in every setting.", C: "To say that all living things need identical bodies." }, answer: "A" },
+{ id: 61, category: "Religious Knowledge", q: "What can you ask yourself when studying a feature of nature?", options: { A: "Which person must have built every natural feature by hand.", B: "How it is made and what function it serves.", C: "How much money could be made by ignoring its function." }, answer: "B" },
+{ id: 62, category: "Religious Knowledge", q: "Allah: Al-Musawwir: Which feature of the hand illustrates individual design?", options: { A: "The colour of a person's sleeve.", B: "The number of rings a person owns.", C: "Fingerprints." }, answer: "C" },
+{ id: 63, category: "Religious Knowledge", q: "What does trying to grasp without using the thumb help demonstrate?", options: { A: "The usefulness of the hand's design.", B: "That hands are useful only when every finger is covered.", C: "That the thumb has no role in ordinary tasks." }, answer: "A" },
+{ id: 64, category: "Religious Knowledge", q: "Allah: Al-Musawwir: What response is encouraged on seeing beauty in nature?", options: { A: "A wish to take credit for creating the world.", B: "Praise and gratitude to Allah.", C: "Pride in being better than everyone else." }, answer: "B" },
+{ id: 65, category: "Religious Knowledge", q: "How could two different flowers both illustrate this attribute?", options: { A: "Only flowers of the same colour can have value.", B: "Differences mean that neither flower can be beautiful.", C: "Their different forms and colours can both show beauty and design." }, answer: "C" },
+{ id: 66, category: "Religious Knowledge", q: "Learning and teaching the Quran: Why is teaching Quran reading to another person valued?", options: { A: "It shares guidance and follows the Prophet's example of teaching.", B: "It removes the teacher's need to practise any good conduct.", C: "It makes the learner more important than every other person." }, answer: "A" },
+{ id: 67, category: "Religious Knowledge", q: "How could a learner show appreciation to a Quran teacher?", options: { A: "Distract other learners whenever the teacher speaks.", B: "Thank them, practise carefully and use what is learned.", C: "Stop practising as soon as a lesson ends." }, answer: "B" },
+{ id: 68, category: "Religious Knowledge", q: "Does learning to read remove the need to understand and practise the teaching?", options: { A: "Yes; reading alone makes behaviour irrelevant.", B: "Yes; understanding should be avoided once reading is learned.", C: "No; reading, understanding and conduct support each other." }, answer: "C" },
+{ id: 69, category: "Religious Knowledge", q: "What is hearsay?", options: { A: "Information repeated from others without direct confirmation.", B: "Something personally observed and checked carefully.", C: "A clearly labelled question whose answer is not yet known." }, answer: "A" },
+{ id: 70, category: "Religious Knowledge", q: "What does the telephone game show about messages?", options: { A: "Only the loudness changes; the meaning can never change.", B: "They can change as they pass from person to person.", C: "Messages always become more accurate when more people repeat them." }, answer: "B" },
+{ id: 71, category: "Religious Knowledge", q: "Why should a rumour be checked before being shared?", options: { A: "Repeating it quickly is always more important than accuracy.", B: "A rumour is reliable whenever it sounds interesting.", C: "Inaccurate information can harm innocent people." }, answer: "C" },
+{ id: 72, category: "Religious Knowledge", q: "Does verifying an important report justify prying into every private or trivial matter?", options: { A: "No; accuracy should not become unnecessary intrusion.", B: "Yes; checking one report gives permission to investigate every private detail.", C: "Yes; privacy is unimportant whenever someone is curious." }, answer: "A" },
+{ id: 73, category: "Religious Knowledge", q: "A class chat shares an unconfirmed accusation. What should you do?", options: { A: "Add details that make the accusation more exciting.", B: "Do not repeat it as fact; check responsibly and avoid harming the person.", C: "Forward it immediately because many people may want to know." }, answer: "B" },
+{ id: 74, category: "Religious Knowledge", q: "Why were ties of brotherhood formed between the Ansar and Muhajirun?", options: { A: "To keep the new arrivals separate from everyone else.", B: "To rank families only by their wealth.", C: "To support and unite the helpers and the newcomers." }, answer: "C" },
+{ id: 75, category: "Religious Knowledge", q: "What direction did Muslims face before the Qiblah changed to the Ka'bah?", options: { A: "Bait-ul-Maqdas in Jerusalem.", B: "The palace of the ruler of Iran.", C: "The battlefield at Uhud." }, answer: "A" },
+{ id: 76, category: "Religious Knowledge", q: "What was the basis of the change of Qiblah?", options: { A: "A wish to face whichever city was closest.", B: "Revelation from Allah.", C: "A decision by merchants to shorten their journeys." }, answer: "B" },
+{ id: 77, category: "Religious Knowledge", q: "Why is the Battle of Badr described as a defensive battle?", options: { A: "The Muslims had set out to conquer every city in Arabia.", B: "It was a contest arranged only for sport.", C: "The Meccan forces threatened the Muslims after their move to Medina." }, answer: "C" },
+{ id: 78, category: "Religious Knowledge", q: "Which side was victorious at Badr in the account?", options: { A: "The Muslims.", B: "The Meccan army.", C: "Neither side took part in a battle." }, answer: "A" },
+{ id: 79, category: "Religious Knowledge", q: "Badr: How many Muslim martyrs are recorded at Badr?", options: { A: "One hundred.", B: "Fourteen.", C: "Seventy." }, answer: "B" },
+{ id: 80, category: "Religious Knowledge", q: "What did the Meccans seek at Uhud?", options: { A: "A new trade route to Syria.", B: "A chance to help the Muslims build a mosque.", C: "Revenge for the defeat at Badr." }, answer: "C" },
+{ id: 81, category: "Religious Knowledge", q: "Why was guarding the mountain pass important?", options: { A: "It protected the Muslims from an attack from behind.", B: "It kept the camp open to an attack from behind.", C: "It was needed only to store food after the battle." }, answer: "A" },
+{ id: 82, category: "Religious Knowledge", q: "Uhud: What happened when some guards left their posts?", options: { A: "The pass became safer because fewer people guarded it.", B: "The opposing force attacked from the rear.", C: "No opposing force noticed the change." }, answer: "B" },
+{ id: 83, category: "Religious Knowledge", q: "Which commander noticed the unguarded pass?", options: { A: "Salman Farsi.", B: "Bilal.", C: "Khalid bin Walid." }, answer: "C" },
+{ id: 84, category: "Religious Knowledge", q: "What lesson about responsibility can be drawn from the guards' mistake?", options: { A: "Keep a trusted duty until properly released rather than assume it no longer matters.", B: "Leave a responsibility whenever a reward seems available elsewhere.", C: "Assume an instruction ends when it becomes inconvenient." }, answer: "A" },
+{ id: 85, category: "Religious Knowledge", q: "Why were Banu Nadir ordered to leave Medina in this workbook's account?", options: { A: "Because the Prophet wanted their homes for himself.", B: "Following an attempt on the Prophet's life.", C: "Because every family wished to join a journey." }, answer: "B" },
+{ id: 86, category: "Religious Knowledge", q: "How did the trench protect Medina?", options: { A: "It gave the invading cavalry an easy road into the city.", B: "It replaced the need to defend the open side.", C: "It blocked the attackers' access on the open side." }, answer: "C" },
+{ id: 87, category: "Religious Knowledge", q: "For about how long was Medina besieged?", options: { A: "One month.", B: "One day.", C: "One year." }, answer: "A" },
+{ id: 88, category: "Religious Knowledge", q: "What event helped bring the siege to an end?", options: { A: "The attackers completed a permanent settlement beside the city.", B: "A fierce storm disrupted the attackers' camp and they withdrew.", C: "The defenders abandoned Medina before the siege began." }, answer: "B" },
+{ id: 89, category: "Religious Knowledge", q: "How does the trench illustrate the value of accepting advice?", options: { A: "Only the oldest idea should ever be considered.", B: "Good advice is useful only if it comes from the leader himself.", C: "A useful idea from a companion helped protect the whole community." }, answer: "C" },
+{ id: 90, category: "Religious Knowledge", q: "Which function helps explain the usefulness of eyelashes in the workbook activity?", options: { A: "Grinding food before it is swallowed.", B: "Supporting the weight of the whole body.", C: "Helping protect the eyes from dust." }, answer: "C" },
+{ id: 91, category: "Religious Knowledge", q: "Why is being light useful for the dandelion seeds shown in the activity?", options: { A: "It helps the wind carry them away from the parent plant.", B: "It makes them unable to move in air.", C: "It causes them to become heavy stones." }, answer: "A" }
+];
+const userAnswers = {};
+let showAllMode = false;
+const container = document.getElementById("quiz-container");
+const categoryFilter = document.getElementById("category-filter");
+const scoreDisplay = document.getElementById("score-display");
+const answeredDisplay = document.getElementById("answered-display");
+const finalScore = document.getElementById("final-score");
+const finalMessage = document.getElementById("final-message");
+const resetBtn = document.getElementById("reset-btn");
+const toggleAnswersBtn = document.getElementById("toggle-answers-btn");
+function updateStats() {
+const total = quizData.length;
+let score = 0;
+let answered = 0;
+quizData.forEach(item => {
+if (userAnswers[item.id]) {
+answered++;
+if (userAnswers[item.id] === item.answer) score++;
+}
+});
+const pct = Math.round((score / total) * 100);
+scoreDisplay.textContent = `Score: ${score} / ${total}`;
+answeredDisplay.textContent = `Answered: ${answered} / ${total}`;
+finalScore.textContent = `${score} / ${total} (${pct}%)`;
+if (answered === 0) {
+finalMessage.textContent = "Select an answer for any question above to test your knowledge.";
+} else if (answered < total) {
+finalMessage.textContent = `You have answered ${answered} of ${total} questions. Keep going!`;
+} else {
+finalMessage.textContent = pct >= 80
+    ? "Masha'Allah! Excellent work completing all 91 questions."
+    : "Quiz completed! Review any highlighted answers above to strengthen your score.";
+}
+}
+function renderQuiz() {
+const filter = categoryFilter.value;
+container.innerHTML = "";
+let currentCat = "";
+const filtered = filter === "ALL"
+? quizData
+: quizData.filter(q => q.category === filter);
+filtered.forEach(item => {
+if (item.category !== currentCat) {
+currentCat = item.category;
+const banner = document.createElement("div");
+banner.className = "section-banner";
+banner.textContent = currentCat;
+container.appendChild(banner);
+}
 
-  
-  
-  </script>
-</body></html>
+const card = document.createElement("div");
+card.className = "question-card";
+
+const chosen = userAnswers[item.id];
+const isAnswered = Boolean(chosen);
+
+card.innerHTML = `
+    <span class="q-meta">
+        ${item.category} &bull; Question ${item.id}
+    </span>
+
+    <div class="q-text">
+        ${item.id}. ${item.q}
+    </div>
+
+    <div class="options" id="opts-${item.id}"></div>
+
+    <div class="feedback ${
+        isAnswered
+            ? (chosen === item.answer ? "show ok" : "show bad")
+            : (showAllMode ? "show ok" : "")
+    }" id="fb-${item.id}">
+        ${
+            isAnswered
+                ? (chosen === item.answer
+                    ? "✓ Correct!"
+                    : `✗ Incorrect. The correct answer is ${item.answer}.`)
+                : (showAllMode
+                    ? `Answer: ${item.answer}`
+                    : "")
+        }
+    </div>
+`;
+
+const optsDiv = card.querySelector(`#opts-${item.id}`);
+
+["A", "B", "C"].forEach(letter => {
+    const btn = document.createElement("button");
+
+    btn.type = "button";
+    btn.className = "option-btn";
+
+    if (isAnswered) {
+        btn.disabled = true;
+
+        if (letter === item.answer) {
+            btn.classList.add("correct");
+        } else if (letter === chosen) {
+            btn.classList.add("wrong");
+        }
+
+    } else if (showAllMode && letter === item.answer) {
+        btn.classList.add("correct");
+    }
+
+    btn.innerHTML = `
+        <span class="opt-letter">${letter}.</span>
+        <span>${item.options[letter]}</span>
+    `;
+
+    btn.addEventListener("click", () => {
+        if (userAnswers[item.id]) return;
+
+        userAnswers[item.id] = letter;
+
+        updateStats();
+        renderQuiz();
+    });
+
+    optsDiv.appendChild(btn);
+});
+
+container.appendChild(card);
+});
+}
+
+categoryFilter.addEventListener("change", renderQuiz);
+toggleAnswersBtn.addEventListener("click", () => {
+showAllMode = !showAllMode;
+toggleAnswersBtn.textContent = showAllMode ? "Hide Unanswered Keys" : "Show All Answers";
+renderQuiz();
+});
+resetBtn.addEventListener("click", () => {
+Object.keys(userAnswers).forEach(k => delete userAnswers[k]);
+showAllMode = false;
+toggleAnswersBtn.textContent = "Show All Answers";
+updateStats();
+renderQuiz();
+window.scrollTo({ top: 0, behavior: "smooth" });
+});
+updateStats();
+renderQuiz();
+</script>
+</body>
+</html>
+
