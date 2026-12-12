@@ -1,25 +1,19 @@
 let movies = [
 	/*
   {
-    "id": "mp4_test",
-    "title": "MP4 Test Video",
-    "img": "live.png",
+    "id": "mp4_test",    "title": "MP4 Test Video",    "img": "live.png",
     "category": "Movies test",
     "video": "https://dn720401.ca.archive.org/0/items/padosan-1978/Padosan%201978.mp4"
   },*/
 
 	/*---------------Live Stream------------------*	
 	{
-    "id": "001hls",
-    "title": "Willow Sports",
-    "img": "live.png",
+    "id": "001hls",    "title": "Willow Sports",    "img": "live.png",
     "category": "Live Stream",
     "video": "https://amg01269-amg01269c1-firetv-us-5377.playouts.now.amagi.tv/playlist.m3u8"
   },
 	{
-    "id": "002hls",
-    "title": "BBC Earth",
-    "img": "https://i.imgur.com/nGSsUd4.png",
+    "id": "002hls",    "title": "BBC Earth",    "img": "https://i.imgur.com/nGSsUd4.png",
     "category": "Live Stream",
     "video": "https://amg00793-bbcstudios-amg00793c3-lg-us-2528.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearta-lgus/playlist.m3u8"
   },
@@ -27,11 +21,9 @@ let movies = [
 	
 	/*
 	{
-    "id": "003hls",
-    "title": "AMC Series LA",
+    "id": "003hls",    "title": "AMC Series LA",
     "img": "https://amc-series.s3.amazonaws.com/menu/hbfen1Gom0_k1cyqi7rw4-amc-series-train-w.png",
-    "category": "Live Stream",
-    "video": "http://45.171.64.30:6060/play/a005/index.m3u8"
+    "category": "Live Stream",    "video": "http://45.171.64.30:6060/play/a005/index.m3u8"
   },
 {
     "id": "004hls",    "title": "AXN",
