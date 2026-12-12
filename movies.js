@@ -49,11 +49,9 @@ let movies = [
 	
 	/* ---------------- Comming Soon ---------------- */
 { 
-		"id": "1170608",
-		"title": "Dune: Part Three (2026)",
+		"id": "1170608",		"title": "Dune: Part Three (2026)",
 		"img": "https://www.themoviedb.org/t/p/w1280/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
-		"category": "Comming Soon",
-		"newAddition": false
+		"category": "Comming Soon",		"newAddition": false
 	},
 
 
@@ -584,7 +582,7 @@ let movies = [
 		 "newAddition": false, "category": "BoxSet", "set": "Angry Birds" },
 		 { 		"id": "1300926",		"title": "The Angry Birds Movie 3 (2026)",
 		"img": "https://www.themoviedb.org/t/p/w1280/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-		"category": ["Comming Soon", "BoxSet"], "set": "Angry Birds" 		"newAddition": false
+		"category": ["Comming Soon", "BoxSet"], "set": "Angry Birds", 		"newAddition": false
 	},
 
 	
