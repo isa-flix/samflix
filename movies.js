@@ -226,7 +226,7 @@ let movies = [
 		"title": "Insurgent (2015)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/dP5Fb6YRfzmCQtRbHOr2kO7tJW9.jpg",
 		"category": "Movie",
-		"newAddition": true
+		"newAddition": false
 	},
 
 	
@@ -291,7 +291,7 @@ let movies = [
 		"title": "Street Fighter (2026)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
 		"category": "Movie",
-		"newAddition": true
+		"newAddition": false
 	},
 
 	{
@@ -392,175 +392,175 @@ let movies = [
 	{
 		"id": "1726", "title": "Iron Man (2008)",
 		"img": "https://www.themoviedb.org/t/p/w1280/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
-    	"category": "Marvel Universe",	"newAddition": true
+    	"category": "Marvel Universe",	"newAddition": false
 	},
 	{
 		"id": "1724", "title": "The Incredible Hulk (2008)",
 		"img": "https://www.themoviedb.org/t/p/w1280/gKzYx79y0AQTL4UAk1cBQJ3nvrm.jpg",
-    	"category": "Marvel Universe",	"newAddition": true
+    	"category": "Marvel Universe",	"newAddition": false
 	},
 	{
 		"id": "10138", "title": "Iron Man 2 (2010)",
 		"img": "https://www.themoviedb.org/t/p/w1280/6WBeq4fCfn7AN0o21W9qNcRF2l9.jpg",
-    	"category": "Marvel Universe",	"newAddition": true
+    	"category": "Marvel Universe",	"newAddition": false
 	},
 	{
 		"id": "10195", "title": "Thor (2011)",
 		"img": "https://www.themoviedb.org/t/p/w1280/prSfAi1xGrhLQNxVSUFh61xQ4Qy.jpg",
-    	"category": "Marvel Universe",	"newAddition": true
+    	"category": "Marvel Universe",	"newAddition": false
 	},
 	{
 		"id": "1771", "title": "Captain America: The First Avenger (2011)",
 		"img": "https://www.themoviedb.org/t/p/w1280/vSNxAJTlD0r02V9sPYpOjqDZXUK.jpg",
-    	"category": "Marvel Universe",	"newAddition": true
+    	"category": "Marvel Universe",	"newAddition": false
 	},
 	{
 		"id": "24428", "title": "The Avengers (2012)",
 		"img": "https://www.themoviedb.org/t/p/w1280/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
-    	"category": "Marvel Universe",	"newAddition": true
+    	"category": "Marvel Universe",	"newAddition": false
 	},
 	{
 		"id": "68721", "title": "Iron Man 3 (2013)",
 		"img": "https://www.themoviedb.org/t/p/w1280/qhPtAc1TKbMPqNvcdXSOn9Bn7hZ.jpg",
-    	"category": "Marvel Universe",	"newAddition": true
+    	"category": "Marvel Universe",	"newAddition": false
 	},
 	{
 		"id": "76338", "title": "Thor: The Dark World (2013)",
 		"img": "https://www.themoviedb.org/t/p/w1280/wp6OxE4poJ4G7c0U2ZIXasTSMR7.jpg",
-    	"category": "Marvel Universe",	"newAddition": true
+    	"category": "Marvel Universe",	"newAddition": false
 	},
 	{
 		"id": "100402", "title": "Captain America: The Winter Soldier (2014)",
 		"img": "https://www.themoviedb.org/t/p/w1280/tVFRpFw3xTedgPGqxW0AOI8Qhh0.jpg",
-    	"category": "Marvel Universe",	"newAddition": true
+    	"category": "Marvel Universe",	"newAddition": false
 	},
 	{
 		"id": "118340", "title": "Guardians of the Galaxy (2014)",
 		"img": "https://www.themoviedb.org/t/p/w1280/r7vmZjiyZw9rpJMQJdXpjgiCOk9.jpg",
-    	"category": "Marvel Universe",	"newAddition": true
+    	"category": "Marvel Universe",	"newAddition": false
 	},
 	{
 		"id": "99861", "title": "Avengers: Age of Ultron (2015)",
 		"img": "https://www.themoviedb.org/t/p/w1280/4ssDuvEDkSArWEdyBl2X5EHvYKU.jpg",
-    	"category": "Marvel Universe",	"newAddition": true
+    	"category": "Marvel Universe",	"newAddition": false
 	},
 	{
 		"id": "102899", "title": "Ant-Man (2015)",
 		"img": "https://www.themoviedb.org/t/p/w1280/rQRnQfUl3kfp78nCWq8Ks04vnq1.jpg",
-    	"category": "Marvel Universe",	"newAddition": true
+    	"category": "Marvel Universe",	"newAddition": false
 	},
 	
 	{
 		"id": "271110", "title": "Captain America: Civil War (2016)",
 		"img": "https://www.themoviedb.org/t/p/w1280/rAGiXaUfPzY7CDEyNKUofk3Kw2e.jpg",
-    	"category": "Marvel Universe",	"newAddition": true
+    	"category": "Marvel Universe",	"newAddition": false
 	},
 	{
 		"id": "284052", "title": "Doctor Strange (2016)",
 		"img": "https://www.themoviedb.org/t/p/w1280/uGBVj3bEbCoZbDjjl9wTxcygko1.jpg",
-    	"category": "Marvel Universe",	"newAddition": true
+    	"category": "Marvel Universe",	"newAddition": false
 	},
 	{
 		"id": "283995", "title": "Guardians of the Galaxy Vol. 2 (2017)",
 		"img": "https://www.themoviedb.org/t/p/w1280/y4MBh0EjBlMuOzv9axM4qJlmhzz.jpg",
-    	"category": "Marvel Universe",	"newAddition": true
+    	"category": "Marvel Universe",	"newAddition": false
 	},
 	
 	{ "id": "315635", "title": "Spider-Man: Homecoming (2017)",
 	 "img": "https://www.themoviedb.org/t/p/w1280/c24sv2weTHPsmDa7jEMN0m2P3RT.jpg",
-	 "category": "Marvel Universe",	"newAddition": true
+	 "category": "Marvel Universe",	"newAddition": false
 	},
 	
 	{
 		"id": "284053", "title": "Thor: Ragnarok (2017)",
 		"img": "https://www.themoviedb.org/t/p/w1280/rzRwTcFvttcN1ZpX2xv4j3tSdJu.jpg",
-    	"category": "Marvel Universe",	"newAddition": true
+    	"category": "Marvel Universe",	"newAddition": false
 	},
 	{
 		"id": "284054", "title": "Black Panther (2018)",
 		"img": "https://www.themoviedb.org/t/p/w1280/uxzzxijgPIY7slzFvMotPv8wjKA.jpg",
-    	"category": "Marvel Universe",	"newAddition": true
+    	"category": "Marvel Universe",	"newAddition": false
 	},
 	{
 		"id": "299536", "title": "Avengers: Infinity War (2018)",
 		"img": "https://www.themoviedb.org/t/p/w1280/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
-    	"category": "Marvel Universe",	"newAddition": true
+    	"category": "Marvel Universe",	"newAddition": false
 	},
 	{
 		"id": "363088", "title": "Ant-Man and the Wasp (2018)",
 		"img": "https://www.themoviedb.org/t/p/w1280/cFQEO687n1K6umXbInzocxcnAQz.jpg",
-    	"category": "Marvel Universe",	"newAddition": true
+    	"category": "Marvel Universe",	"newAddition": false
 	},
 	{
 		"id": "299537", "title": "Captain Marvel (2019)",
 		"img": "https://www.themoviedb.org/t/p/w1280/AtsgWhDnHTq68L0lLsUrCnM7TjG.jpg",
-    	"category": "Marvel Universe",	"newAddition": true
+    	"category": "Marvel Universe",	"newAddition": false
 	},
 	{
 		"id": "299534", "title": "Avengers: Endgame (2019)",
 		"img": "https://www.themoviedb.org/t/p/w1280/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg",
-    	"category": "Marvel Universe",	"newAddition": true
+    	"category": "Marvel Universe",	"newAddition": false
 	},
 	{
 		"id": "429617", "title": "Spider-Man: Far From Home (2019)",
 		"img": "https://www.themoviedb.org/t/p/w1280/4q2NNj4S5dG2RLF9CpXsej7yXl.jpg",
-    	"category": "Marvel Universe",	"newAddition": true
+    	"category": "Marvel Universe",	"newAddition": false
 	},
 /*
 	{
 		"id": "", "title": "",
 		"img": "",
-    	"category": "Marvel Universe",	"newAddition": true
+    	"category": "Marvel Universe",	"newAddition": false
 	},
 {
 		"id": "", "title": "",
 		"img": "",
-    	"category": "Marvel Universe",	"newAddition": true
+    	"category": "Marvel Universe",	"newAddition": false
 	},
 {
 		"id": "", "title": "",
 		"img": "",
-    	"category": "Marvel Universe",	"newAddition": true
+    	"category": "Marvel Universe",	"newAddition": false
 	},
 {
 		"id": "", "title": "",
 		"img": "",
-    	"category": "Marvel Universe",	"newAddition": true
+    	"category": "Marvel Universe",	"newAddition": false
 	},
 {
 		"id": "", "title": "",
 		"img": "",
-    	"category": "Marvel Universe",	"newAddition": true
+    	"category": "Marvel Universe",	"newAddition": false
 	},
 {
 		"id": "", "title": "",
 		"img": "",
-    	"category": "Marvel Universe",	"newAddition": true
+    	"category": "Marvel Universe",	"newAddition": false
 	},
 {
 		"id": "", "title": "",
 		"img": "",
-    	"category": "Marvel Universe",	"newAddition": true
+    	"category": "Marvel Universe",	"newAddition": false
 	},
 {
 		"id": "", "title": "",
 		"img": "",
-    	"category": "Marvel Universe",	"newAddition": true
+    	"category": "Marvel Universe",	"newAddition": false
 	},
 {
 		"id": "", "title": "",
 		"img": "",
-    	"category": "Marvel Universe",	"newAddition": true
+    	"category": "Marvel Universe",	"newAddition": false
 	},
 {
 		"id": "", "title": "",
 		"img": "",
-    	"category": "Marvel Universe",	"newAddition": true
+    	"category": "Marvel Universe",	"newAddition": false
 	},
 */
 	
 	
-	/* ---------------- Hindi ---------------- */
+	/* ---------------- Hindi ---------------- *
 
 	{
 		"id": "801688", "title": "Kalki 2898-AD (2024)",
@@ -581,7 +581,7 @@ let movies = [
 	 	"category": "Indian Movies"
 	},
 
-	/* ---------------- TV Friendly ---------------- */
+	/* ---------------- TV Friendly ---------------- *
 	{
 		"id": "20622",
 		"title": "Padosan_1968",
@@ -589,7 +589,7 @@ let movies = [
 		"video": "https://ia601708.us.archive.org/9/items/ek-phool-char-kante-1960-hindi.-webrip.-480p.-x-264.-aac..-arabic.-esubs.-by.juleyano/Padosan%20%281968%29%20Hindi.WEB.DL.480p.Amazon.AVC.x264.AAC.Arabic.ESubs.BY.juleyano.ia.mp4",
 		"category": "Indian Movies"
 	},
-/* ---------------- Dev Anand Movies ---------------- */
+/* ---------------- Dev Anand Movies ---------------- *
 {
 		"id": "326498",
 		"title": "Funtoosh 1956",
@@ -615,10 +615,10 @@ let movies = [
 
 		{ "id": "153518", "title": "The Angry Birds Movie (2016)",
 		 "img": "https://www.themoviedb.org/t/p/w1280/iOH0fEFtV9z9rZp9zmBFGGeWicv.jpg",
-		 "newAddition": true, "category": "BoxSet", "set": "Angry Birds" },
+		 "newAddition": false, "category": "BoxSet", "set": "Angry Birds" },
 		{ "id": "454640", "title": "The Angry Birds Movie 2 (2019)",
 		 "img": "https://www.themoviedb.org/t/p/w1280/ebe8hJRCwdflNQbUjRrfmqtUiNi.jpg",
-		 "newAddition": true, "category": "BoxSet", "set": "Angry Birds" },
+		 "newAddition": false, "category": "BoxSet", "set": "Angry Birds" },
 	
 	/* ---------------- Home Alone ---------------- */
 
@@ -637,7 +637,7 @@ let movies = [
 		 "newAddition": false, "category": "BoxSet", "set": "Home Alone" },
 		{ "id": "134375", "title": "Home Alone: The Holiday Heist (2012)",
 		 "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/aP6NPJeiv30d82lZF1baZ3qRBcZ.jpg",
-		 "newAddition": true, "category": "BoxSet", "set": "Home Alone" },
+		 "newAddition": false, "category": "BoxSet", "set": "Home Alone" },
 		{ "id": "654974", "title": "Home Sweet Home Alone (2021)",
 		 "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/fP3VvqUjEBjawxZHL4sYCq2ZdJD.jpg",
 		 "newAddition": false, "category": "BoxSet", "set": "Home Alone" },
@@ -701,7 +701,7 @@ let movies = [
 		 "img": "https://www.themoviedb.org/t/p/w1280/xiDGcXJTvu1lazFRYip6g1eLt9c.jpg", "category": "BoxSet", "set": "X-Men" },
 		{ "id": "533535", "title": "Deadpool & Wolverine (2024)",
 		 "img": "https://www.themoviedb.org/t/p/w1280/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg", "category": "BoxSet", "set": "X-Men",
-			 "newAddition": true },
+			 "newAddition": false },
 	
 		
 	
@@ -1117,7 +1117,7 @@ let movies = [
 	{ "id": "tt32558705", "title": "The Hunger Games: Sunrise on the Reaping",
 	 "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
 	 "category": "BoxSet", "set": "The Hunger Games",
-	"newAddition": true
+	"newAddition": false
 	},
 
 	/* ---------------- Final Destination ---------------- */
