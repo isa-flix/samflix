@@ -79,7 +79,7 @@ let movies = [
 	{ 
 		"id": "1538497",		"title": "Hexed (2026)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
-		"category": "Kids",		"newAddition": false
+		"category": "Kids",		"newAddition": true
 	},
 	
 	{ 
@@ -164,7 +164,8 @@ let movies = [
 	},
 { 
 		"id": "791523", "title": "Wild Wood (2026)",
-	"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg", "category": "Kids" 
+	"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+	"category": "Kids", "newAddition": true 
 	},
 	
 /* ---------------- Movies ---------------- */
@@ -229,7 +230,7 @@ let movies = [
 	{
 		"id": "1153576",		"title": "Street Fighter (2026)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-		"category": "Movie",		"newAddition": false
+		"category": "Movie",		"newAddition": true
 	},
 
 	{
@@ -508,7 +509,7 @@ let movies = [
 	{ 
 		"id": "969681",		"title": "Spider-Man: Brand New Day (2026)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/iPOn6DinuVyLY17YM9mKuPofV08.jpg",
-		"category": ["Marvel Universe", "BoxSet"], "set": "Spider Man", "newAddition": false
+		"category": ["Marvel Universe", "BoxSet"], "set": "Spider Man", "newAddition": true
 	},
 
 	{ 
@@ -1078,7 +1079,7 @@ let movies = [
 	{ "id": "tt32558705", "title": "The Hunger Games: Sunrise on the Reaping",
 	 "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
 	 "category": "BoxSet", "set": "The Hunger Games",
-	"newAddition": false
+	"newAddition": true
 	},
 
 	/* ---------------- Final Destination ---------------- */
