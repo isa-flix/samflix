@@ -57,23 +57,9 @@ let movies = [
 	
 	/* ---------------- Comming Soon ---------------- */
 { 
-		"id": "1300926",
-		"title": "The Angry Birds Movie 3 (2026)",
-		"img": "https://www.themoviedb.org/t/p/w1280/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-		"category": "Comming Soon",
-		"newAddition": false
-	},
-{ 
 		"id": "1170608",
 		"title": "Dune: Part Three (2026)",
 		"img": "https://www.themoviedb.org/t/p/w1280/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
-		"category": "Comming Soon",
-		"newAddition": false
-	},
-{ 
-		"id": "1003596",
-		"title": "Avengers: Doomsday (2026)",
-		"img": "https://www.themoviedb.org/t/p/w1280/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
 		"category": "Comming Soon",
 		"newAddition": false
 	},
@@ -346,13 +332,7 @@ let movies = [
 		"category": "Movie"
 	},
 
-	{ 
-		"id": "969681",
-		"title": "Spider-Man: Brand New Day (2026)",
-		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/iPOn6DinuVyLY17YM9mKuPofV08.jpg",
-		"category": "Movie"
-	},
-	
+		
 
 { 
 		"id": "11260",
@@ -495,7 +475,7 @@ let movies = [
 	{
 		"id": "299537", "title": "Captain Marvel (2019)",
 		"img": "https://www.themoviedb.org/t/p/w1280/AtsgWhDnHTq68L0lLsUrCnM7TjG.jpg",
-    	"category": "Marvel Universe",	"newAddition": false
+    	"category": ["Marvel Universe", "BoxSet"], "set": "Captain Marvel", "newAddition": false
 	},
 	{
 		"id": "299534", "title": "Avengers: Endgame (2019)",
@@ -505,8 +485,7 @@ let movies = [
 	{
 		"id": "429617", "title": "Spider-Man: Far From Home (2019)",
 		"img": "https://www.themoviedb.org/t/p/w1280/4q2NNj4S5dG2RLF9CpXsej7yXl.jpg",
-    	"category": ["Marvel Universe", "BoxSet"], "set": "Spider Man",
-		"newAddition": false
+    	"category": ["Marvel Universe", "BoxSet"], "set": "Spider Man",		"newAddition": false
 	},
 
 	{
@@ -535,33 +514,66 @@ let movies = [
 		"img": "https://www.themoviedb.org/t/p/w1280/ddJcSKbcp4rKZTmuyWaMhuwcfMz.jpg",
     	"category": ["Marvel Universe", "BoxSet"], "set": "Doctor Strange", "newAddition": false
 	},
-	/*
 {
-		"id": "", "title": "",
-		"img": "",
-    	"category": "Marvel Universe",	"newAddition": false
+		"id": "616037", "title": "Thor: Love and Thunder (2022)",
+		"img": "https://www.themoviedb.org/t/p/w1280/pIkRyD18kl4FhoCNQuWxWu5cBLM.jpg",
+    	"category": ["Marvel Universe", "BoxSet"], "set": "Thor", "newAddition": false
 	},
+	
 {
-		"id": "", "title": "",
-		"img": "",
-    	"category": "Marvel Universe",	"newAddition": false
+		"id": "505642", "title": "Black Panther: Wakanda Forever (2022)",
+		"img": "https://www.themoviedb.org/t/p/w1280/sv1xJUazXeYqALzczSZ3O6nkH75.jpg",
+    	"category": ["Marvel Universe", "BoxSet"], "set": "Black Panther", "newAddition": false
 	},
-{
-		"id": "", "title": "",
-		"img": "",
-    	"category": "Marvel Universe",	"newAddition": false
+	{
+		"id": "640146", "title": "Ant-Man and the Wasp: Quantumania (2023)",
+		"img": "https://www.themoviedb.org/t/p/w1280/14SLpyaZRyld83ERrxbjvD73D6Q.jpg",
+    	"category": ["Marvel Universe", "BoxSet"], "set": "Ant Man", "newAddition": false
 	},
-{
-		"id": "", "title": "",
-		"img": "",
-    	"category": "Marvel Universe",	"newAddition": false
+	{
+		"id": "447365", "title": "Guardians of the Galaxy Vol. 3 (2023)",
+		"img": "https://www.themoviedb.org/t/p/w1280/r2J02Z2OpNTctfOSN1Ydgii51I3.jpg",
+    	"category": ["Marvel Universe", "BoxSet"], "set": "Guardians of the Galaxy", "newAddition": false
 	},
-{
-		"id": "", "title": "",
-		"img": "",
-    	"category": "Marvel Universe",	"newAddition": false
+	{
+		"id": "609681", "title": "The Marvels (2023)",
+		"img": "https://www.themoviedb.org/t/p/w1280/9GBhzXMFjgcZ3FdR9w3bUMMTps5.jpg",
+    	"category": ["Marvel Universe", "BoxSet"], "set": "Captain Marvel", "newAddition": false
 	},
-*/
+	{ "id": "533535", "title": "Deadpool & Wolverine (2024)",
+		 "img": "https://www.themoviedb.org/t/p/w1280/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg",
+	 "category": ["Marvel Universe", "BoxSet"], "set": "X-Men", "newAddition": false
+	 },
+	
+	{
+		"id": "822119", "title": "Captain America: Brave New World (2025)",
+		"img": "https://www.themoviedb.org/t/p/w1280/pzIddUEMWhWzfvLI3TwxUG2wGoi.jpg",
+    	"category": ["Marvel Universe", "BoxSet"], "set": "Captain America", "newAddition": false
+	},
+	{
+		"id": "986056", "title": "Thunderbolts* (2025)",
+		"img": "https://www.themoviedb.org/t/p/w1280/hqcexYHbiTBfDIdDWxrxPtVndBX.jpg",
+    	"category": "Marvel Universe", "newAddition": false
+	},
+	{
+		"id": "617126", "title": "The Fantastic 4: First Steps (2025)",
+		"img": "https://www.themoviedb.org/t/p/w1280/nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg",
+    	"category": ["Marvel Universe", "newAddition": false
+	},
+
+	{ 
+		"id": "969681",		"title": "Spider-Man: Brand New Day (2026)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/iPOn6DinuVyLY17YM9mKuPofV08.jpg",
+		"category": ["Marvel Universe", "BoxSet"], "set": "Spider Man", "newAddition": false
+	},
+
+	{ 
+		"id": "1003596",		"title": "Avengers: Doomsday (2026)",
+		"img": "https://www.themoviedb.org/t/p/w1280/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+		"category": ["Marvel Universe", "Comming Soon", "BoxSet"], "set": "Avengers", "newAddition": false
+	},
+
+
 	
 	
 	/* ---------------- Hindi ---------------- *
@@ -623,6 +635,11 @@ let movies = [
 		{ "id": "454640", "title": "The Angry Birds Movie 2 (2019)",
 		 "img": "https://www.themoviedb.org/t/p/w1280/ebe8hJRCwdflNQbUjRrfmqtUiNi.jpg",
 		 "newAddition": false, "category": "BoxSet", "set": "Angry Birds" },
+		 { 		"id": "1300926",		"title": "The Angry Birds Movie 3 (2026)",
+		"img": "https://www.themoviedb.org/t/p/w1280/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+		"category": ["Comming Soon", "BoxSet"], "set": "Angry Birds" 		"newAddition": false
+	},
+
 	
 	/* ---------------- Home Alone ---------------- */
 
@@ -703,9 +720,7 @@ let movies = [
 		 "img": "https://www.themoviedb.org/t/p/w1280/cCTJPelKGLhALq3r51A9uMonxKj.jpg", "category": "BoxSet", "set": "X-Men" },
 		{ "id": "340102", "title": "The New Mutants (2020)",
 		 "img": "https://www.themoviedb.org/t/p/w1280/xiDGcXJTvu1lazFRYip6g1eLt9c.jpg", "category": "BoxSet", "set": "X-Men" },
-		{ "id": "533535", "title": "Deadpool & Wolverine (2024)",
-		 "img": "https://www.themoviedb.org/t/p/w1280/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg", "category": "BoxSet", "set": "X-Men",
-			 "newAddition": false },
+		
 	
 		
 	
