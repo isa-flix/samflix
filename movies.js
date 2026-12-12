@@ -419,6 +419,88 @@ let movies = [
 		"img": "https://www.themoviedb.org/t/p/w1280/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
     	"category": "Marvel Universe",	"newAddition": true
 	},
+	{
+		"id": "68721", "title": "Iron Man 3 (2013)",
+		"img": "https://www.themoviedb.org/t/p/w1280/qhPtAc1TKbMPqNvcdXSOn9Bn7hZ.jpg",
+    	"category": "Marvel Universe",	"newAddition": true
+	},
+	{
+		"id": "76338", "title": "Thor: The Dark World (2013)",
+		"img": "https://www.themoviedb.org/t/p/w1280/wp6OxE4poJ4G7c0U2ZIXasTSMR7.jpg",
+    	"category": "Marvel Universe",	"newAddition": true
+	},
+	{
+		"id": "100402", "title": "Captain America: The Winter Soldier (2014)",
+		"img": "https://www.themoviedb.org/t/p/w1280/tVFRpFw3xTedgPGqxW0AOI8Qhh0.jpg",
+    	"category": "Marvel Universe",	"newAddition": true
+	},
+	{
+		"id": "118340", "title": "Guardians of the Galaxy (2014)",
+		"img": "https://www.themoviedb.org/t/p/w1280/r7vmZjiyZw9rpJMQJdXpjgiCOk9.jpg",
+    	"category": "Marvel Universe",	"newAddition": true
+	},
+	{
+		"id": "99861", "title": "Avengers: Age of Ultron (2015)",
+		"img": "https://www.themoviedb.org/t/p/w1280/4ssDuvEDkSArWEdyBl2X5EHvYKU.jpg",
+    	"category": "Marvel Universe",	"newAddition": true
+	},
+	{
+		"id": "102899", "title": "Ant-Man (2015)",
+		"img": "https://www.themoviedb.org/t/p/w1280/rQRnQfUl3kfp78nCWq8Ks04vnq1.jpg",
+    	"category": "Marvel Universe",	"newAddition": true
+	},
+	/*
+	{
+		"id": "", "title": "",
+		"img": "",
+    	"category": "Marvel Universe",	"newAddition": true
+	},
+	{
+		"id": "", "title": "",
+		"img": "",
+    	"category": "Marvel Universe",	"newAddition": true
+	},
+	{
+		"id": "", "title": "",
+		"img": "",
+    	"category": "Marvel Universe",	"newAddition": true
+	},
+	{
+		"id": "", "title": "",
+		"img": "",
+    	"category": "Marvel Universe",	"newAddition": true
+	},
+	{
+		"id": "", "title": "",
+		"img": "",
+    	"category": "Marvel Universe",	"newAddition": true
+	},
+	{
+		"id": "", "title": "",
+		"img": "",
+    	"category": "Marvel Universe",	"newAddition": true
+	},
+	{
+		"id": "", "title": "",
+		"img": "",
+    	"category": "Marvel Universe",	"newAddition": true
+	},
+	{
+		"id": "", "title": "",
+		"img": "",
+    	"category": "Marvel Universe",	"newAddition": true
+	},
+	{
+		"id": "", "title": "",
+		"img": "",
+    	"category": "Marvel Universe",	"newAddition": true
+	},
+	{
+		"id": "", "title": "",
+		"img": "",
+    	"category": "Marvel Universe",	"newAddition": true
+	},
+	*/
 	
 	
 	/* ---------------- Hindi ---------------- */
