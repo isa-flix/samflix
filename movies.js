@@ -68,129 +68,104 @@ let movies = [
 	
 	/* ---------------- Kids ---------------- */
 	{ 
-		"id": "1184918",
-		"title": "The Wild Robot (2024)",
+		"id": "1184918",		"title": "The Wild Robot (2024)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg",
-		"category": "Kids",
-		"newAddition": false
+		"category": "Kids",		"newAddition": false
 	},
 
 	{ 
-		"id": "170687",
-		"title": "The Boxtrolls (2014)",
+		"id": "170687",		"title": "The Boxtrolls (2014)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/npBf0yc5Gt7aAyyVOcYtFyT2IPa.jpg",
-		
-		"category": "Kids",
-		"newAddition": false
+		"category": "Kids",		"newAddition": false
 	},
 
 	{ 
-		"id": "116711",
-		"title": "Epic (2013)",
+		"id": "116711",		"title": "Epic (2013)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/81cSsWzjTfR3cJSqnTiHwy1eyPK.jpg",
-		"category": "Kids",
-		"newAddition": false
+		"category": "Kids",		"newAddition": false
 	},
 
 	
 	{ 
-		"id": "1538497",
-		"title": "Hexed (2026)",
+		"id": "1538497",		"title": "Hexed (2026)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
-		"category": "Kids",
-		"newAddition": false
+		"category": "Kids",		"newAddition": false
 	},
 	
 	{ 
-		"id": "10588",
-		"title": "The Cat in the Hat (2023)",
+		"id": "10588",		"title": "The Cat in the Hat (2023)",
 		"img": "https://www.themoviedb.org/t/p/w1280/7I1FevUX4PrxWOOOBTmjT70v553.jpg",
-		"category": "Kids",
-		"newAddition": false
+		"category": "Kids",		"newAddition": false
 	},
 
 	/*{"id": "1117898","title": "The Cat in the Hat (2026)",
 	"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",	"category": "Kids"},*/
 
 	{ 
-		"id": "1204680",
-		"title": "Coyote vs. Acme (2026)",
+		"id": "1204680",		"title": "Coyote vs. Acme (2026)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
-		"category": "Kids",
-		"newAddition": false
+		"category": "Kids",		"newAddition": false
 	},
 	
 	{ 
-		"id": "1315772",
-		"title": "Minions & Monsters (2026)",
+		"id": "1315772",		"title": "Minions & Monsters (2026)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/4LwvU9SZc8QQzW1X1FAPhNbXnEU.jpg",
 		"category": "Kids"
 	},
 
 	{
-		"id": "1185806",
-		"title": "PAW Patrol: The Dino Movie (2026)",
+		"id": "1185806",		"title": "PAW Patrol: The Dino Movie (2026)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/jqxuYbNEaaGJNxmoj2n4vNyehRB.jpg",
 		"category": "Kids"
-
 	},
 
-	
 		{
-		"id": "980431",
-		"title": "Avatar Aang: The Last Airbender (2026)",
+		"id": "980431",		"title": "Avatar Aang: The Last Airbender (2026)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
 		"category": "Kids"
-
 	},
 
 	
 		{
-		"id": "1301421",
-		"title": "The Sheep Detectives 2026",
+		"id": "1301421",		"title": "The Sheep Detectives 2026",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/mGWOmj2jHFol3kOGNv1EhbSDDE1.jpg",
 		"category": "Kids"
-
 	},
 
 	
 	{
-		"id": "539745",
-		"title": "Animal Farm 2026",
+		"id": "539745",		"title": "Animal Farm 2026",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/6pzI1DIlxwAFffw9OZcG6cr031U.jpg",
 		"category": "Kids"
-
 	},
 	
 	{
-		"id": "tt0121164",
-		"title": "Corpse Bride",
+		"id": "tt0121164",		"title": "Corpse Bride",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/isb2Qow76GpqYmsSyfdMfsYAjts.jpg",
 		"category": "Kids"
 	},
 	{
-		"id": "1007757",
-		"title": "Swapped",
+		"id": "1007757",		"title": "Swapped",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/tHhxWxge06goXU6ZQH1hj7vK8Hd.jpg",
 		"category": "Kids"
 	},
 	{
-		"id": "tt27613895",
-		"title": "GOAT",
+		"id": "tt27613895",		"title": "GOAT",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/wfuqMlaExcoYiUEvKfVpUTt1v4u.jpg",
 		"category": "Kids"
 	},
 	
     { 
-		"id": "tt15678738",
-		"title": "David", 
+		"id": "tt15678738",		"title": "David", 
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/7lFG1WrCwAxBfyGK8ahlBVzXno7.jpg",
 		"category": "Kids"
 	},
 
 		
 	{ 
-		"id": "tt26443616", "title": "Hoppers", "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/xjtWQ2CL1mpmMNwuU5HeS4Iuwuu.jpg", "category": "Kids" 
+		"id": "tt26443616", "title": "Hoppers",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/xjtWQ2CL1mpmMNwuU5HeS4Iuwuu.jpg",
+		"category": "Kids" 
 	},
 
 { 
@@ -204,20 +179,16 @@ let movies = [
 	
 /* ---------------- Movies ---------------- */
 	{ 
-		"id": "262500",
-		"title": "Insurgent (2015)",
+		"id": "262500",		"title": "Insurgent (2015)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/dP5Fb6YRfzmCQtRbHOr2kO7tJW9.jpg",
-		"category": "Movie",
-		"newAddition": false
+		"category": "Movie",		"newAddition": false
 	},
 
 	
 	{ 
-		"id": "8698",
-		"title": "The League of Extraordinary Gentlemen (2003)",
+		"id": "8698",		"title": "The League of Extraordinary Gentlemen (2003)",
 		"img": "https://www.themoviedb.org/t/p/w1280/kdAuVFP63XXxnb983ry2pLCKd9S.jpg",
-		"category": "Movie",
-		"newAddition": false
+		"category": "Movie",		"newAddition": false
 	},
 
 	
@@ -230,8 +201,7 @@ let movies = [
 	{
 		"id": "1562642", 		"title": "Ghost Soldier (2026)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-		"category": "Movie",
-		"newAddition": false
+		"category": "Movie",		"newAddition": false
 	},
 	{
 		"id": "1148365", 		"title": "Matchbox the Movie (2026)",
@@ -247,8 +217,7 @@ let movies = [
 
 	
 	{
-		"id": "1562777",
-		"title": "The Stunt Driver (2026)",
+		"id": "1562777",		"title": "The Stunt Driver (2026)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/jFiMdTG8Hw41A3VxrzLEWtMFIYX.jpg",
 		"category": "Movie"
 	},
@@ -261,69 +230,59 @@ let movies = [
 
 	
 	{
-		"id": "1384216",
-		"title": "The Dog Stars (2026)",
+		"id": "1384216",		"title": "The Dog Stars (2026)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/A7i16oDi03qrKep5pBfuTWNUTb.jpg",
 		"category": "Movie"
 	},
 
 	
 	{
-		"id": "1153576",
-		"title": "Street Fighter (2026)",
+		"id": "1153576",		"title": "Street Fighter (2026)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-		"category": "Movie",
-		"newAddition": false
+		"category": "Movie",		"newAddition": false
 	},
 
 	{
-		"id": "1561726",
-		"title": "MasterPlan (2026)",
+		"id": "1561726",		"title": "MasterPlan (2026)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/5xmXVd7nCK3tAo34XkO58SxUCip.jpg",
 		"category": "Movie"
 	},
 
 
 	{
-		"id": "95350",
-		"title": "Lanterns (2026)",
+		"id": "95350",		"title": "Lanterns (2026)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/gpC7h43xPMEV3goYMQShfJbTtLq.jpg",
 		"category": "Movie"
 	},
 {
-		"id": "1263337",
-		"title": "Hear of the Beast (2026)",
+		"id": "1263337",		"title": "Hear of the Beast (2026)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/mYqiF90igComG2L2qm8SwFbaMwn.jpg",
 		"category": "Movie"
 	},
 
 { 
-		"id": "1058424",
-		"title": "Hope 2026",
+		"id": "1058424",		"title": "Hope 2026",
 		"img": "https://www.themoviedb.org/t/p/w1280/h39KOfADZB5I7JzNh9ih9GbZdoK.jpg",
 		"category": "Movie"
 	},
 
 	
 	{ 
-		"id": "1204680",
-		"title": "Coyote vs. Acme (2026)",
+		"id": "1204680",		"title": "Coyote vs. Acme (2026)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/orkLtdgMGiO9rTVMqJ1kKwrnup1.jpg",
 		"category": "Movie"
 	},
 
 	
 	{ 
-		"id": "1368337",
-		"title": "The Odyssey (2026)",
+		"id": "1368337",		"title": "The Odyssey (2026)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
 		"category": "Movie"
 	},
 
 	
 	{ 
-		"id": "1288445",
-		"title": "Mutiny (2026)",
+		"id": "1288445",		"title": "Mutiny (2026)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/aAnTt6KpmbbHbd6xH3FQFlppZjc.jpg",
 		"category": "Movie"
 	},
@@ -331,36 +290,36 @@ let movies = [
 		
 
 { 
-		"id": "11260",
-		"title": "meet_dave",
+		"id": "11260",		"title": "meet_dave",
 		"img": "https://www.themoviedb.org/t/p/w1280/3Qfav5aVRcZmq854olMjJ795JJ2.jpg",
 		"category": "Movie"
-	},
+},
 	
 	{
-		"id": "454639",
-		"title": "Master of the Universe",
+		"id": "454639",		"title": "Master of the Universe",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/3YMd9Ogae4rDKLWuAZFuse9xhc5.jpg",
 		"category": "Movie"
 	},
 	{
-		"id": "tt2120120",
-		"title": "Pixels 2015",
+		"id": "tt2120120",		"title": "Pixels 2015",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/4aE5mGxjP8S1YOE4lpwj6OQcLZy.jpg",
 		"category": "Movie"
 	},
 	{
-		"id": "tt3566834",
-		"title": "A Minecraft Movie",
+		"id": "tt3566834",		"title": "A Minecraft Movie",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/iPPTGh2OXuIv6d7cwuoPkw8govp.jpg",
 		"category": "Movie"
 	},
 	
 	
-	{ "id": "tt2094766", "title": "Assassin's Creed", "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/v0Grw2r5iHohH2TMepZnRQCpWB3.jpg", "category": "Movie" },
-	{ "id": "tt0383010", "title": "The Three Stooges 2012", "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/gElz0Gu4Opl79upXWVA3FWPzPqn.jpg", "category": "Movie" },
-	{ "id": "tt15398776", "title": "Oppenheimer", "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/2y48XTa483LRFIb5fDKOwr8DHWz.jpg", "category": "Movie" },
-	{ "id": "tt12042730", "title": "Project Hail Mary", "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/wXmoUdNvLx8Iiplgbuc1svl3b2d.jpg", "category": "Movie" },
+	{ "id": "tt2094766", "title": "Assassin's Creed",
+	 "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/v0Grw2r5iHohH2TMepZnRQCpWB3.jpg", "category": "Movie" },
+	{ "id": "tt0383010", "title": "The Three Stooges 2012",
+	 "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/gElz0Gu4Opl79upXWVA3FWPzPqn.jpg", "category": "Movie" },
+	{ "id": "tt15398776", "title": "Oppenheimer",
+	 "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/2y48XTa483LRFIb5fDKOwr8DHWz.jpg", "category": "Movie" },
+	{ "id": "tt12042730", "title": "Project Hail Mary",
+	 "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/wXmoUdNvLx8Iiplgbuc1svl3b2d.jpg", "category": "Movie" },
 
 	/* ---------------------------- Marvel Universe -------------------------
 	************************************************************************/
