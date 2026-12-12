@@ -775,6 +775,18 @@ Fantasy
             { season: 3, episodes: 8 }
         ]
     },
+    {
+        id: "Shadow-and-bone",
+        title: "Shadow and Bone (2021)",
+          category: "Fantasy",
+        img: "https://www.themoviedb.org/t/p/w1280/mS9O9mjPlwpLTne4JgQlDkgREWA.jpg",
+        tmdb_id: "85720",
+        seasons: [
+            { season: 1, episodes: 8 },
+            { season: 2, episodes: 8 }
+        ]
+    },
+  
 /***********************************************************
 Sitcoms
 ***********************************************************/
