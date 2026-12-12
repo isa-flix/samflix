@@ -449,58 +449,115 @@ let movies = [
 		"img": "https://www.themoviedb.org/t/p/w1280/rQRnQfUl3kfp78nCWq8Ks04vnq1.jpg",
     	"category": "Marvel Universe",	"newAddition": true
 	},
-	/*
+	
+	{
+		"id": "271110", "title": "Captain America: Civil War (2016)",
+		"img": "https://www.themoviedb.org/t/p/w1280/rAGiXaUfPzY7CDEyNKUofk3Kw2e.jpg",
+    	"category": "Marvel Universe",	"newAddition": true
+	},
+	{
+		"id": "284052", "title": "Doctor Strange (2016)",
+		"img": "https://www.themoviedb.org/t/p/w1280/uGBVj3bEbCoZbDjjl9wTxcygko1.jpg",
+    	"category": "Marvel Universe",	"newAddition": true
+	},
+	{
+		"id": "283995", "title": "Guardians of the Galaxy Vol. 2 (2017)",
+		"img": "https://www.themoviedb.org/t/p/w1280/y4MBh0EjBlMuOzv9axM4qJlmhzz.jpg",
+    	"category": "Marvel Universe",	"newAddition": true
+	},
+	
+	{ "id": "315635", "title": "Spider-Man: Homecoming (2017)",
+	 "img": "https://www.themoviedb.org/t/p/w1280/c24sv2weTHPsmDa7jEMN0m2P3RT.jpg",
+	 "category": "Marvel Universe",	"newAddition": true
+	},
+	
+	{
+		"id": "284053", "title": "Thor: Ragnarok (2017)",
+		"img": "https://www.themoviedb.org/t/p/w1280/rzRwTcFvttcN1ZpX2xv4j3tSdJu.jpg",
+    	"category": "Marvel Universe",	"newAddition": true
+	},
+	{
+		"id": "284054", "title": "Black Panther (2018)",
+		"img": "https://www.themoviedb.org/t/p/w1280/uxzzxijgPIY7slzFvMotPv8wjKA.jpg",
+    	"category": "Marvel Universe",	"newAddition": true
+	},
+	{
+		"id": "299536", "title": "Avengers: Infinity War (2018)",
+		"img": "https://www.themoviedb.org/t/p/w1280/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
+    	"category": "Marvel Universe",	"newAddition": true
+	},
+	{
+		"id": "363088", "title": "Ant-Man and the Wasp (2018)",
+		"img": "https://www.themoviedb.org/t/p/w1280/cFQEO687n1K6umXbInzocxcnAQz.jpg",
+    	"category": "Marvel Universe",	"newAddition": true
+	},
+	{
+		"id": "299537", "title": "Captain Marvel (2019)",
+		"img": "https://www.themoviedb.org/t/p/w1280/AtsgWhDnHTq68L0lLsUrCnM7TjG.jpg",
+    	"category": "Marvel Universe",	"newAddition": true
+	},
+	{
+		"id": "299534", "title": "Avengers: Endgame (2019)",
+		"img": "https://www.themoviedb.org/t/p/w1280/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg",
+    	"category": "Marvel Universe",	"newAddition": true
+	},
+	{
+		"id": "429617", "title": "Spider-Man: Far From Home (2019)",
+		"img": "https://www.themoviedb.org/t/p/w1280/4q2NNj4S5dG2RLF9CpXsej7yXl.jpg",
+    	"category": "Marvel Universe",	"newAddition": true
+	},
+/*
 	{
 		"id": "", "title": "",
 		"img": "",
     	"category": "Marvel Universe",	"newAddition": true
 	},
-	{
+{
 		"id": "", "title": "",
 		"img": "",
     	"category": "Marvel Universe",	"newAddition": true
 	},
-	{
+{
 		"id": "", "title": "",
 		"img": "",
     	"category": "Marvel Universe",	"newAddition": true
 	},
-	{
+{
 		"id": "", "title": "",
 		"img": "",
     	"category": "Marvel Universe",	"newAddition": true
 	},
-	{
+{
 		"id": "", "title": "",
 		"img": "",
     	"category": "Marvel Universe",	"newAddition": true
 	},
-	{
+{
 		"id": "", "title": "",
 		"img": "",
     	"category": "Marvel Universe",	"newAddition": true
 	},
-	{
+{
 		"id": "", "title": "",
 		"img": "",
     	"category": "Marvel Universe",	"newAddition": true
 	},
-	{
+{
 		"id": "", "title": "",
 		"img": "",
     	"category": "Marvel Universe",	"newAddition": true
 	},
-	{
+{
 		"id": "", "title": "",
 		"img": "",
     	"category": "Marvel Universe",	"newAddition": true
 	},
-	{
+{
 		"id": "", "title": "",
 		"img": "",
     	"category": "Marvel Universe",	"newAddition": true
 	},
-	*/
+*/
 	
 	
 	/* ---------------- Hindi ---------------- */
