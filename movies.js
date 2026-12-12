@@ -430,6 +430,16 @@ let movies = [
 	
 	/* ---------------- Movie Sets ---------------- */
 
+/* ---------------- Angry Birds ---------------- */
+
+
+		{ "id": "153518", "title": "The Angry Birds Movie (2016)",
+		 "img": "https://www.themoviedb.org/t/p/w1280/iOH0fEFtV9z9rZp9zmBFGGeWicv.jpg",
+		 "newAddition": true, "category": "BoxSet", "set": "Angry Birds" },
+		{ "id": "454640", "title": "The Angry Birds Movie 2 (2019)",
+		 "img": "https://www.themoviedb.org/t/p/w1280/ebe8hJRCwdflNQbUjRrfmqtUiNi.jpg",
+		 "newAddition": true, "category": "BoxSet", "set": "Angry Birds" },
+	
 	/* ---------------- Home Alone ---------------- */
 
 
