@@ -55,7 +55,7 @@ let movies = [
 */
 	
 	
-	/* ---------------- Kids ---------------- */
+	/* ---------------- Comming Soon ---------------- */
 { 
 		"id": "1300926",
 		"title": "The Angry Birds Movie 3 (2026))",
@@ -63,8 +63,17 @@ let movies = [
 		"category": "Comming Soon",
 		"newAddition": false
 	},
+{ 
+		"id": "1170608",
+		"title": "Dune: Part Three (2026)",
+		"img": "https://www.themoviedb.org/t/p/w1280/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
+		"category": "Comming Soon",
+		"newAddition": false
+	},
+
 
 	
+	/* ---------------- Kids ---------------- */
 	{ 
 		"id": "1184918",
 		"title": "The Wild Robot (2024)",
