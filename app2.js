@@ -62,6 +62,8 @@ function resolveStreamUrl(movie) {
     return null;
 }
 
+
+
 /* ---------------- DISPLAY COLLECTIONS ---------------- */
 
 function displayAll() {
@@ -70,8 +72,15 @@ function displayAll() {
 
     container.replaceChildren();
 
+    // Get all individual categories
     const categories = [
-        ...new Set(allMovies.map(movie => movie.category || "Other"))
+        ...new Set(
+            allMovies.flatMap(movie =>
+                Array.isArray(movie.category)
+                    ? movie.category
+                    : [movie.category || "Other"]
+            )
+        )
     ];
 
     categories.forEach(category => {
@@ -83,20 +92,29 @@ function displayAll() {
         const grid = document.createElement("div");
         grid.className = "grid";
 
+        // BOXSET CATEGORY
         if (category === "BoxSet") {
             const sets = [
                 ...new Set(
                     allMovies
-                        .filter(movie => movie.category === "BoxSet")
+                        .filter(movie =>
+                            (Array.isArray(movie.category)
+                                ? movie.category
+                                : [movie.category]
+                            ).includes("BoxSet")
+                        )
                         .map(movie => movie.set)
                         .filter(Boolean)
                 )
             ];
 
             sets.forEach(setName => {
-                const firstMovie = allMovies.find(
-                    movie => movie.category === "BoxSet" &&
-                             movie.set === setName
+                const firstMovie = allMovies.find(movie =>
+                    (Array.isArray(movie.category)
+                        ? movie.category
+                        : [movie.category]
+                    ).includes("BoxSet") &&
+                    movie.set === setName
                 );
 
                 if (firstMovie) {
@@ -105,9 +123,16 @@ function displayAll() {
                     );
                 }
             });
+
         } else {
+            // ALL OTHER CATEGORIES
             allMovies
-                .filter(movie => (movie.category || "Other") === category)
+                .filter(movie =>
+                    (Array.isArray(movie.category)
+                        ? movie.category
+                        : [movie.category || "Other"]
+                    ).includes(category)
+                )
                 .forEach(movie => grid.appendChild(createCard(movie)));
         }
 
@@ -117,6 +142,7 @@ function displayAll() {
         }
     });
 }
+
 
 /* ---------------- BOX SETS ---------------- */
 
