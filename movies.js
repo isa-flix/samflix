@@ -56,7 +56,15 @@ let movies = [
 	
 	
 	/* ---------------- Kids ---------------- */
+{ 
+		"id": "1300926",
+		"title": "The Angry Birds Movie 3 (2026))",
+		"img": "https://www.themoviedb.org/t/p/w1280/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+		"category": "Comming Soon",
+		"newAddition": false
+	},
 
+	
 	{ 
 		"id": "1184918",
 		"title": "The Wild Robot (2024)",
