@@ -502,7 +502,7 @@ let movies = [
 	{
 		"id": "617126", "title": "The Fantastic 4: First Steps (2025)",
 		"img": "https://www.themoviedb.org/t/p/w1280/nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg",
-    	"category": ["Marvel Universe", "newAddition": false
+    	"category": "Marvel Universe", "newAddition": false
 	},
 
 	{ 
@@ -1050,21 +1050,21 @@ let movies = [
 		"title": "The Maze Runner 2014",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/2rOonEo6b6wENhucsuoXXzoXejM.jpg",
 		"category": "BoxSet",
-		"set": "The Maze Runner",
+		"set": "The Maze Runner"
 	},
 		{
 		"id": "tt4046784",
 		"title": "Maze Runner: The Scorch Trials 2015",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/pCIdUSdcSfXzSlBGjqfzIREeFIl.jpg",
 		"category": "BoxSet",
-		"set": "The Maze Runner",
+		"set": "The Maze Runner"
 	},
 		{
 		"id": "tt4500922",
 		"title": "Maze Runner: The Death Cure 2018",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/2zYfzA3TBwrMC8tfFbpiTLODde0.jpg",
 		"category": "BoxSet",
-		"set": "The Maze Runner",
+		"set": "The Maze Runner"
 	},
 
 /* ---------------- The Hunger Games ---------------- */
