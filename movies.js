@@ -393,8 +393,7 @@ let movies = [
 	
 	{ "id": "315635", "title": "Spider-Man: Homecoming (2017)",
 	 "img": "https://www.themoviedb.org/t/p/w1280/c24sv2weTHPsmDa7jEMN0m2P3RT.jpg",
-	 	"category": ["Marvel Universe", "BoxSet"], "set": "Spider Man",
-		"newAddition": false
+	 	"category": ["Marvel Universe", "BoxSet"], "set": "Spider Man",		"newAddition": false
 	},
 	
 	{
@@ -574,7 +573,8 @@ let movies = [
 /* ---------------- Angry Birds ---------------- */
 
 
-		{ "id": "153518", "title": "The Angry Birds Movie (2016)",
+		{ 
+			"id": "153518", "title": "The Angry Birds Movie (2016)",
 		 "img": "https://www.themoviedb.org/t/p/w1280/iOH0fEFtV9z9rZp9zmBFGGeWicv.jpg",
 		 "newAddition": false, "category": "BoxSet", "set": "Angry Birds" },
 		{ "id": "454640", "title": "The Angry Birds Movie 2 (2019)",
