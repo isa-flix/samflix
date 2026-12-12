@@ -802,8 +802,8 @@ body.sam-modal-open,body.sam-player-open { overflow:hidden; }
     height: calc(100% + 40px);
     object-fit: cover;
     object-position: center;
-    filter: blur(22px) saturate(1.3);
-    opacity: 0.35;
+    filter: blur(6px) saturate(1.3);
+    opacity: 0.75;
     z-index: 0;
     pointer-events: none;
 }
