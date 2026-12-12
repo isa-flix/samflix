@@ -6,7 +6,21 @@ let seriesList = [
   /**********************************************************************
    Kids
 ******************************************************************/
-                {
+  
+  {
+        id: "knuckles",
+        title: "Knuckles (2024)",
+        category: "Kids",
+        img: "https://www.themoviedb.org/t/p/w1280/icctvRV6JzbLMkaS46NVIv4XpmJ.jpg",
+        tmdb_id: "158300",
+        seasons: [
+                { season: 1, episodes: 6 }
+                
+             ]
+    },
+
+
+  {
         id: "Coven-academy",
         title: "Coven Academy (2026)",
         category: "Kids",
