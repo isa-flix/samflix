@@ -468,7 +468,8 @@ let movies = [
 	
 	{ "id": "315635", "title": "Spider-Man: Homecoming (2017)",
 	 "img": "https://www.themoviedb.org/t/p/w1280/c24sv2weTHPsmDa7jEMN0m2P3RT.jpg",
-	 "category": "Marvel Universe",	"newAddition": false
+	 	"category": ["Marvel Universe", "BoxSet"], "set": "Spider Man",
+		"newAddition": false
 	},
 	
 	{
@@ -504,29 +505,32 @@ let movies = [
 	{
 		"id": "429617", "title": "Spider-Man: Far From Home (2019)",
 		"img": "https://www.themoviedb.org/t/p/w1280/4q2NNj4S5dG2RLF9CpXsej7yXl.jpg",
-    	"category": "Marvel Universe",	"newAddition": false
+    	"category": ["Marvel Universe", "BoxSet"], "set": "Spider Man",
+		"newAddition": false
 	},
-/*
+
 	{
-		"id": "", "title": "",
-		"img": "",
+		"id": "497698", "title": "Black Widow (2021)",
+		"img": "https://www.themoviedb.org/t/p/w1280/qAZ0pzat24kLdO3o8ejmbLxyOac.jpg",
     	"category": "Marvel Universe",	"newAddition": false
 	},
 {
-		"id": "", "title": "",
-		"img": "",
+		"id": "566525", "title": "Shang-Chi and the Legend of the Ten Rings (2021)",
+		"img": "https://www.themoviedb.org/t/p/w1280/9f2Q0U3IOsLgrI2HkvldwSABZy5.jpg",
     	"category": "Marvel Universe",	"newAddition": false
 	},
 {
-		"id": "", "title": "",
-		"img": "",
+		"id": "524434", "title": "Eternals (2021)",
+		"img": "https://www.themoviedb.org/t/p/w1280/lFByFSLV5WDJEv3KabbdAF959F2.jpg",
     	"category": "Marvel Universe",	"newAddition": false
 	},
 {
-		"id": "", "title": "",
-		"img": "",
-    	"category": "Marvel Universe",	"newAddition": false
+		"id": "634649", "title": "Spider-Man: No Way Home (2021)",
+		"img": "https://www.themoviedb.org/t/p/w1280/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
+    	"category": ["Marvel Universe", "BoxSet"], "set": "Spider Man",
+		"newAddition": false
 	},
+	/*
 {
 		"id": "", "title": "",
 		"img": "",
@@ -997,10 +1001,7 @@ let movies = [
 		{ "id": "559", "title": "spider-man-3", "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/qFmwhVUoUSXjkKRmca5yGDEXBIj.jpg", "category": "BoxSet", "set": "Spider Man" },
 		{ "id": "1930", "title": "the-amazing-spder-man", "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/3zbb5XD0hEA8IpAcUmv1J9Rej3B.jpg", "category": "BoxSet", "set": "Spider Man" },
 		{ "id": "102382", "title": "the-amazing-spder-man 2", "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/op0a1oqtQgmbkfzGgwnMIOk8QzC.jpg", "category": "BoxSet", "set": "Spider Man" },
-		{ "id": "315635", "title": "spider-man-homecoming", "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/wFNNv1ZHglNdXJLYiEgpLY5sa9S.jpg", "category": "BoxSet", "set": "Spider Man" },
-		{ "id": "429617", "title": "spider-man-far-from-home", "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/8QwrFOKh7rhWPa0XaXrowMcyAio.jpg", "category": "BoxSet", "set": "Spider Man" },
-		{ "id": "634649", "title": "spider-man-no-way-home", "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg", "category": "BoxSet", "set": "Spider Man" },
-		{ "id": "969681", "title": "spider-man-brand-new-day", "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/yyB2VJEW3an2xCdcYCPQhn9QERR.jpg", "category": "BoxSet", "set": "Spider Man" },
+		
 
 		/* ---------------- Fast and Furious ---------------- */
 
