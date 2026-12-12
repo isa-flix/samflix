@@ -58,7 +58,7 @@ let movies = [
 	/* ---------------- Comming Soon ---------------- */
 { 
 		"id": "1300926",
-		"title": "The Angry Birds Movie 3 (2026))",
+		"title": "The Angry Birds Movie 3 (2026)",
 		"img": "https://www.themoviedb.org/t/p/w1280/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
 		"category": "Comming Soon",
 		"newAddition": false
@@ -67,6 +67,13 @@ let movies = [
 		"id": "1170608",
 		"title": "Dune: Part Three (2026)",
 		"img": "https://www.themoviedb.org/t/p/w1280/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
+		"category": "Comming Soon",
+		"newAddition": false
+	},
+{ 
+		"id": "1003596",
+		"title": "Avengers: Doomsday (2026)",
+		"img": "https://www.themoviedb.org/t/p/w1280/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
 		"category": "Comming Soon",
 		"newAddition": false
 	},
@@ -379,6 +386,40 @@ let movies = [
 	{ "id": "tt15398776", "title": "Oppenheimer", "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/2y48XTa483LRFIb5fDKOwr8DHWz.jpg", "category": "Movie" },
 	{ "id": "tt12042730", "title": "Project Hail Mary", "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/wXmoUdNvLx8Iiplgbuc1svl3b2d.jpg", "category": "Movie" },
 
+	/* ---------------------------- Marvel Universe -------------------------
+	************************************************************************/
+	
+	{
+		"id": "1726", "title": "Iron Man (2008)",
+		"img": "https://www.themoviedb.org/t/p/w1280/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
+    	"category": "Marvel Universe",	"newAddition": true
+	},
+	{
+		"id": "1724", "title": "The Incredible Hulk (2008)",
+		"img": "https://www.themoviedb.org/t/p/w1280/gKzYx79y0AQTL4UAk1cBQJ3nvrm.jpg",
+    	"category": "Marvel Universe",	"newAddition": true
+	},
+	{
+		"id": "10138", "title": "Iron Man 2 (2010)",
+		"img": "https://www.themoviedb.org/t/p/w1280/6WBeq4fCfn7AN0o21W9qNcRF2l9.jpg",
+    	"category": "Marvel Universe",	"newAddition": true
+	},
+	{
+		"id": "10195", "title": "Thor (2011)",
+		"img": "https://www.themoviedb.org/t/p/w1280/prSfAi1xGrhLQNxVSUFh61xQ4Qy.jpg",
+    	"category": "Marvel Universe",	"newAddition": true
+	},
+	{
+		"id": "1771", "title": "Captain America: The First Avenger (2011)",
+		"img": "https://www.themoviedb.org/t/p/w1280/vSNxAJTlD0r02V9sPYpOjqDZXUK.jpg",
+    	"category": "Marvel Universe",	"newAddition": true
+	},
+	{
+		"id": "24428", "title": "The Avengers (2012)",
+		"img": "https://www.themoviedb.org/t/p/w1280/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
+    	"category": "Marvel Universe",	"newAddition": true
+	},
+	
 	
 	/* ---------------- Hindi ---------------- */
 
