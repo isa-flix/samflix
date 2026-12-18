@@ -166,7 +166,7 @@ let movies = [
 /* ---------------- Movies ---------------- */
 
 	 { 		"id": "1260649",		"title": "Jumanji: Open World (2026)",
-		"img": "https://www.themoviedb.org/t/p/w1280/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/eo1lbyYVkOcgAf3AsgKcLb5hOS1.jpg",
 		"category": ["Comming Soon", "BoxSet", "Movie"], "set": "Jumanji", 		"newAddition": false
 	},
 	
