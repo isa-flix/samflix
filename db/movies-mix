@@ -1,0 +1,156 @@
+movies.push(
+
+  /* ---------------- Movies ---------------- */
+
+	 { 		"id": "1260649",		"title": "Jumanji: Open World (2026)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/eo1lbyYVkOcgAf3AsgKcLb5hOS1.jpg",
+		"category": ["Comming Soon", "BoxSet", "Movie"], "set": "Jumanji", 		"newAddition": false
+	},
+	
+	
+	{ 
+		"id": "262500",		"title": "Insurgent (2015)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/dP5Fb6YRfzmCQtRbHOr2kO7tJW9.jpg",
+		"category": "Movie",		"newAddition": false
+	},
+
+	
+	{ 
+		"id": "8698",		"title": "The League of Extraordinary Gentlemen (2003)",
+		"img": "https://www.themoviedb.org/t/p/w1280/kdAuVFP63XXxnb983ry2pLCKd9S.jpg",
+		"category": "Movie",		"newAddition": false
+	},
+
+	
+	{
+		"id": "1185344", 		"title": "The Beast (2026)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/ocg5JfJP19fodcv5uQUApkmZMdI.jpg",
+		"category": "Movie"
+	},
+
+	{
+		"id": "1562642", 		"title": "Ghost Soldier (2026)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+		"category": "Movie",		"newAddition": false
+	},
+	{
+		"id": "1148365", 		"title": "Matchbox the Movie (2026)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/aHhHRz6nOpwkqJs5ASeRGAdK2dt.jpg",
+		"category": "Movie"
+	},
+
+	{
+		"id": "1294189", 		"title": "The Mongoose (2026)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/eSS5mvSG84UUuvtbHel5Yu3Wik4.jpg",
+		"category": "Movie"
+	},
+
+	
+	{
+		"id": "1562777",		"title": "The Stunt Driver (2026)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/jFiMdTG8Hw41A3VxrzLEWtMFIYX.jpg",
+		"category": "Movie"
+	},
+
+	{
+		"id": "1195803",		"title": "Wicker (2026)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/eOYkNDalgt1v6UGjw3AoFR5qo9D.jpg",
+		"category": "Movie"
+	},
+
+	
+	{
+		"id": "1384216",		"title": "The Dog Stars (2026)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/A7i16oDi03qrKep5pBfuTWNUTb.jpg",
+		"category": "Movie"
+	},
+
+	
+	{
+		"id": "1153576",		"title": "Street Fighter (2026)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+		"category": "Movie",		"newAddition": true
+	},
+
+	{
+		"id": "1561726",		"title": "MasterPlan (2026)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/5xmXVd7nCK3tAo34XkO58SxUCip.jpg",
+		"category": "Movie"
+	},
+
+
+	{
+		"id": "95350",		"title": "Lanterns (2026)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/gpC7h43xPMEV3goYMQShfJbTtLq.jpg",
+		"category": "Movie"
+	},
+{
+		"id": "1263337",		"title": "Hear of the Beast (2026)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/mYqiF90igComG2L2qm8SwFbaMwn.jpg",
+		"category": "Movie"
+	},
+
+{ 
+		"id": "1058424",		"title": "Hope 2026",
+		"img": "https://www.themoviedb.org/t/p/w1280/h39KOfADZB5I7JzNh9ih9GbZdoK.jpg",
+		"category": "Movie"
+	},
+
+	
+	{ 
+		"id": "1204680",		"title": "Coyote vs. Acme (2026)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/orkLtdgMGiO9rTVMqJ1kKwrnup1.jpg",
+		"category": "Movie"
+	},
+
+	
+	{ 
+		"id": "1368337",		"title": "The Odyssey (2026)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+		"category": "Movie"
+	},
+
+	
+	{ 
+		"id": "1288445",		"title": "Mutiny (2026)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/aAnTt6KpmbbHbd6xH3FQFlppZjc.jpg",
+		"category": "Movie"
+	},
+
+		
+
+{ 
+		"id": "11260",		"title": "meet_dave",
+		"img": "https://www.themoviedb.org/t/p/w1280/3Qfav5aVRcZmq854olMjJ795JJ2.jpg",
+		"category": "Movie"
+},
+	
+	{
+		"id": "454639",		"title": "Master of the Universe",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/3YMd9Ogae4rDKLWuAZFuse9xhc5.jpg",
+		"category": "Movie"
+	},
+	{
+		"id": "tt2120120",		"title": "Pixels 2015",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/4aE5mGxjP8S1YOE4lpwj6OQcLZy.jpg",
+		"category": "Movie"
+	},
+	{
+		"id": "tt3566834",		"title": "A Minecraft Movie",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/iPPTGh2OXuIv6d7cwuoPkw8govp.jpg",
+		"category": "Movie"
+	},
+	
+	
+	{ "id": "tt2094766", "title": "Assassin's Creed",
+	 "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/v0Grw2r5iHohH2TMepZnRQCpWB3.jpg", "category": "Movie" },
+	{ "id": "tt0383010", "title": "The Three Stooges 2012",
+	 "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/gElz0Gu4Opl79upXWVA3FWPzPqn.jpg", "category": "Movie" },
+	{ "id": "tt15398776", "title": "Oppenheimer",
+	 "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/2y48XTa483LRFIb5fDKOwr8DHWz.jpg", "category": "Movie" },
+	{ "id": "tt12042730", "title": "Project Hail Mary",
+	 "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/wXmoUdNvLx8Iiplgbuc1svl3b2d.jpg", "category": "Movie" },
+
+
+  // ...add the rest of your Marvel items here
+);
