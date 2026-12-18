@@ -164,6 +164,13 @@ let movies = [
 	},
 	
 /* ---------------- Movies ---------------- */
+
+	 { 		"id": "1260649",		"title": "Jumanji: Open World (2026)",
+		"img": "https://www.themoviedb.org/t/p/w1280/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+		"category": ["Comming Soon", "BoxSet", "Movie"], "set": "Jumanji", 		"newAddition": false
+	},
+	
+	
 	{ 
 		"id": "262500",		"title": "Insurgent (2015)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/dP5Fb6YRfzmCQtRbHOr2kO7tJW9.jpg",
