@@ -341,14 +341,6 @@ movies.push(
 		"set": "Harry Potter"
 		
 	},
-	/*-------------The Movie Popeye ---------------------*/
-	{
-		"id": "11335",
-		"title": "Popeye (1980)",
-		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/tH8qTYf5iLw6PN3UJymct3BoQfN.jpg",
-		"category": "Movie"
-		
-	},
 	
 /* ---------------- Tom And Jerry ---------------- */
 
