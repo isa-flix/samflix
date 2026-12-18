@@ -48,11 +48,6 @@ let movies = [
 	
 	
 	/* ---------------- Comming Soon ---------------- */
-{ 
-		"id": "1170608",		"title": "Dune: Part Three (2026)",
-		"img": "https://www.themoviedb.org/t/p/w1280/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
-		"category": "Comming Soon",		"newAddition": false
-	},
 
 
 	
@@ -627,8 +622,7 @@ let movies = [
 		{
 		"id": "1170608",		"title": "Dune: Part Three (2026)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-		"category": "BoxSet",
-		"set": "Dune"
+		"category": "BoxSet", "set": "Dune", 		"newAddition": true
 	},
 	{
 		"id": "841",	"title": "Dune (1984)",
