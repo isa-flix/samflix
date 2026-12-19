@@ -65,6 +65,20 @@ function resolveStreamUrl(movie) {
 
 
 /* ---------------- DISPLAY COLLECTIONS ---------------- */
+const setPosters = {
+    "Arnold Schwarzenegger": "https://upload.wikimedia.org/wikipedia/commons/2/2b/A._Schwarzenegger_%283x4_close_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original"
+    
+};
+const categoryOrder = [
+    "Coming Soon",
+    "Kids",
+    "Movie",
+    "Indian Movies",
+    "BoxSet",
+    "Marvel Universe",
+];
+
+
 function displayAll() {
     const container = document.getElementById("mainContainer");
     if (!container) return;
