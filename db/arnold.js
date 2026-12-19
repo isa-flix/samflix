@@ -1,7 +1,18 @@
 movies.push(
 
 	
-	/* ---------------- Arnold Schwarzenegger ---------------- */
+	/* ---------------- Arnold Schwarzenegger ----------------
+	
+	{
+		"id": "",		"title": "",
+		"img": "",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
+		
+	},
+	
+	
+	
+	*/
 	{
 		"id": "5227",
 		"title": "Hercules in New York (1970)",
@@ -10,6 +21,42 @@ movies.push(
 		"set": "Arnold Schwarzenegger"
 		
 	},
+	{
+		"id": "1847",		"title": "The Long Goodbye (1973)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/16Gu0Vg7tBdoRxg1NJDwlTKx1hG.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
+		
+	},
+
+{
+		"id": "5228",		"title": "Stay Hungry (1976)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/zQLi4PlSisKOApQaE0r5bQzM5sM.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
+		
+	},
+	
+{
+		"id": "5205",		"title": "Pumping Iron (1977)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/x0zmAcHKzvfjd6nBwUF6T659JjT.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
+		
+	},
+	
+{
+		"id": "163907",		"title": "The Villain (1979)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/cFfvbHzSU6mwp6cQz3FhYugmFsP.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
+		
+	},
+	
+{
+		"id": "23050",		"title": "Scavenger Hunt (1979)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/in8CHWcEoLyPCJvb624x5PmVGEv.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
+		
+	},
+	
+
 	
 	{
 		"id": "218",
