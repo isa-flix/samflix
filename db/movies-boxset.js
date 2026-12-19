@@ -14,7 +14,7 @@ movies.push(
 		 "newAddition": false, "category": "BoxSet", "set": "Angry Birds" },
 		 { 		"id": "1300926",		"title": "The Angry Birds Movie 3 (2026)",
 		"img": "https://www.themoviedb.org/t/p/w1280/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-		"category": ["coming Soon", "BoxSet"], "set": "Angry Birds", 		"newAddition": false
+		"category": ["Coming Soon", "BoxSet"], "set": "Angry Birds", 		"newAddition": false
 	},
 
 	
