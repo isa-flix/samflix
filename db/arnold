@@ -1,0 +1,21 @@
+movies.push(
+
+	
+	/* ---------------- Arnold Schwarzenegger ---------------- */
+
+
+
+		{ 
+			"id": "Arnold", "title": "Arnold Schwarzenegger",
+		 "img": "https://upload.wikimedia.org/wikipedia/commons/2/2b/A._Schwarzenegger_%283x4_close_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+		 "newAddition": false, "category": "BoxSet", "set": "Arnold Schwarzenegger" },
+
+{
+		"id": "",
+		"title": "",
+		"img": "",
+		 "newAddition": false, "category": "BoxSet", "set": "Arnold Schwarzenegger" }
+
+  
+  // ...add the rest of your Marvel items here
+);
