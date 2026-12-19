@@ -78,6 +78,12 @@ const categoryOrder = [
     "Marvel Universe",
 ];
 
+function getSets(movie) {
+    if (!movie.set) return [];
+    return Array.isArray(movie.set) ? movie.set : [movie.set];
+}
+
+
 
 function displayAll() {
     const container = document.getElementById("mainContainer");
