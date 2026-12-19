@@ -157,7 +157,7 @@ function displayAll() {
     );
 }
 
-        } else {
+         else {
             // ALL OTHER CATEGORIES
             allMovies
                 .filter(movie =>
