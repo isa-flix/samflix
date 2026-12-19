@@ -76,6 +76,12 @@ const categoryOrder = [
     "Marvel Universe",
 ];
 
+// Helper to handle both single string sets and arrays of sets
+function getSets(movie) {
+    if (!movie.set) return [];
+    return Array.isArray(movie.set) ? movie.set : [movie.set];
+}
+
 function displayAll() {
     const container = document.getElementById("mainContainer");
     if (!container) return;
@@ -114,27 +120,24 @@ function displayAll() {
 
         // BOXSET CATEGORY
         if (category === "BoxSet") {
+            const boxSetMovies = allMovies.filter(movie =>
+                (Array.isArray(movie.category)
+                    ? movie.category
+                    : [movie.category]
+                ).includes("BoxSet")
+            );
+
             const sets = [
                 ...new Set(
-                    allMovies
-                        .filter(movie =>
-                            (Array.isArray(movie.category)
-                                ? movie.category
-                                : [movie.category]
-                            ).includes("BoxSet")
-                        )
-                        .map(movie => movie.set)
+                    boxSetMovies
+                        .flatMap(movie => getSets(movie))
                         .filter(Boolean)
                 )
             ];
 
             sets.forEach(setName => {
-                const firstMovie = allMovies.find(movie =>
-                    (Array.isArray(movie.category)
-                        ? movie.category
-                        : [movie.category]
-                    ).includes("BoxSet") &&
-                    movie.set === setName
+                const firstMovie = boxSetMovies.find(movie =>
+                    getSets(movie).includes(setName)
                 );
 
                 if (firstMovie) {
@@ -185,7 +188,7 @@ function openSet(setName) {
     grid.className = "grid";
 
     allMovies
-        .filter(movie => movie.set === setName)
+        .filter(movie => getSets(movie).includes(setName))
         .forEach(movie => grid.appendChild(createCard(movie)));
 
     container.append(heading, back, grid);
