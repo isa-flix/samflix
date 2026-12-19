@@ -118,7 +118,7 @@ movies.push(
 		"title": "The Expendables 2 (2012)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/74rTIGyGoIu5KSxDVMdr8H3MtMo.jpg",
 		"category": "BoxSet",
-		"set": "The Expendables"
+		"set": ["The Expendables", "Arnold Schwarzenegger"],
 		
 	},
 
