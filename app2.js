@@ -72,7 +72,7 @@ const categoryOrder = [
     "Kids",
     "Movie",
     "Indian Movies",
-    "BoxSet"
+    "BoxSet",
     "Marvel Universe",
 ];
 
