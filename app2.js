@@ -66,7 +66,7 @@ function resolveStreamUrl(movie) {
 
 /* ---------------- DISPLAY COLLECTIONS ---------------- */
 const setPosters = {
-    "Arnold Schwarzenegger": "https://upload.wikimedia.org/wikipedia/commons/2/2b/A._Schwarzenegger_%283x4_close_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original"
+    "Arnold Schwarzenegger": "https://upload.wikimedia.org/wikipedia/commons/2/2b/A._Schwarzenegger_%283x4_close_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "Marvel Universe":"https://emby.media/community/uploads/inline/7975/5bbffb6a00fa4_MarvelCinematicUniverseposter.png"
 };
 const categoryOrder = [
