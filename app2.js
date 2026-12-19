@@ -66,13 +66,23 @@ function resolveStreamUrl(movie) {
 
 /* ---------------- DISPLAY COLLECTIONS ---------------- */
 
+// 1. Set your preferred order here (spelling must match movie.category)
+const categoryOrder = [
+    "Comming Soon",
+    "Kids",
+    "Movie",
+    "Indian Movies",
+    "BoxSet"
+    "Marvel Universe",
+];
+
 function displayAll() {
     const container = document.getElementById("mainContainer");
     if (!container) return;
 
     container.replaceChildren();
 
-    // Get all individual categories
+    // 2. Get all individual categories and sort them by categoryOrder
     const categories = [
         ...new Set(
             allMovies.flatMap(movie =>
@@ -81,7 +91,17 @@ function displayAll() {
                     : [movie.category || "Other"]
             )
         )
-    ];
+    ].sort((a, b) => {
+        const indexA = categoryOrder.indexOf(a);
+        const indexB = categoryOrder.indexOf(b);
+
+        // Push categories not listed in categoryOrder to the bottom
+        if (indexA === -1 && indexB === -1) return 0;
+        if (indexA === -1) return 1;
+        if (indexB === -1) return -1;
+
+        return indexA - indexB;
+    });
 
     categories.forEach(category => {
         const section = document.createElement("section");
