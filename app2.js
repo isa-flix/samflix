@@ -65,27 +65,6 @@ function resolveStreamUrl(movie) {
 
 
 /* ---------------- DISPLAY COLLECTIONS ---------------- */
-
-// 1. Set your preferred order here (spelling must match movie.category)
-const setPosters = {
-    "Arnold Schwarzenegger": "https://upload.wikimedia.org/wikipedia/commons/2/2b/A._Schwarzenegger_%283x4_close_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-};
-
-const categoryOrder = [
-    "Coming Soon",
-    "Kids",
-    "Movie",
-    "Indian Movies",
-    "BoxSet",
-    "Marvel Universe",
-];
-
-// Helper to handle both single string sets and arrays of sets
-function getSets(movie) {
-    if (!movie.set) return [];
-    return Array.isArray(movie.set) ? movie.set : [movie.set];
-}
-
 function displayAll() {
     const container = document.getElementById("mainContainer");
     if (!container) return;
@@ -144,20 +123,21 @@ function displayAll() {
                     getSets(movie).includes(setName)
                 );
 
-               if (firstMovie) {
-    grid.appendChild(
-        createCard(
-            {
-                ...firstMovie,
-                title: setName,
-                img: setPosters[setName] || firstMovie.img
-            },
-            () => openSet(setName)
-        )
-    );
-}
+                if (firstMovie) {
+                    grid.appendChild(
+                        createCard(
+                            {
+                                ...firstMovie,
+                                title: setName,
+                                img: setPosters[setName] || firstMovie.img
+                            },
+                            () => openSet(setName)
+                        )
+                    );
+                }
+            });
 
-         else {
+        } else {
             // ALL OTHER CATEGORIES
             allMovies
                 .filter(movie =>
