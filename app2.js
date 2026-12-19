@@ -142,7 +142,7 @@ function displayAll() {
 
                 if (firstMovie) {
                     grid.appendChild(
-                        createCard(firstMovie, () => openSet(setName))
+                        createCard({ ...firstMovie, title: setName }, () => openSet(setName))
                     );
                 }
             });
