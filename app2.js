@@ -68,7 +68,7 @@ function resolveStreamUrl(movie) {
 
 // 1. Set your preferred order here (spelling must match movie.category)
 const categoryOrder = [
-    "Comming Soon",
+    "Coming Soon",
     "Kids",
     "Movie",
     "Indian Movies",
