@@ -56,9 +56,20 @@ movies.push(
 		
 	},
 	
-
-	
 	{
+		"id": "9387",		"title": "Conan the Barbarian (1982)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/qw2A587Ee61IwcSOLNFRhuOACZZ.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
+		
+	},
+	{
+		"id": "9610",		"title": "Conan the Destroyer (1984)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/m5i7S46DT1ESy7URkh2l92awGRr.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
+		
+	},
+
+		{
 		"id": "218",
 		"title": "The Terminator (1984)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/qvktm0BHcnmDpul4Hz01GIazWPr.jpg",
@@ -66,6 +77,66 @@ movies.push(
 		"set": ["Terminator", "Arnold Schwarzenegger"]
 		
 	},
+
+	
+	{
+		"id": "9626",		"title": "Red Sonja (1985)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/83v0W5cCSFsWpI0cAj8DRlihySN.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
+		
+	},
+	{
+		"id": "10999",		"title": "Commando (1985)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/ollPAAAgZ7euU8VisfqU3cuXhZ6.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
+		
+	},
+	{
+		"id": "2099",		"title": "Raw Deal (1986)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/1Y2GgDyNJFELoSIVlRhFQSs23Uo.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
+		
+	},
+	{
+		"id": "106",		"title": "Predator (1987)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/k3mW4qfJo6SKqe6laRyNGnbB9n5.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
+		
+	},
+	{
+		"id": "865",		"title": "The Running Man (1987)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/b9l8GXrwQcuRfZXBKO6hnnAjoba.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
+		
+	},
+	{
+		"id": "9604",		"title": "Red Heat (1988)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/AoJTHXmO01EZgT0p1YTsGBEQxLj.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
+		
+	},
+	{
+		"id": "9439",		"title": "Twins (1988)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/stJx9BQZbXrZnTGf9Erc7d2UMVc.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
+		
+	},
+	{
+		"id": "861",		"title": "Total Recall (1990)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/k62LisG7J56LBQpCYvbO7NQNQyI.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
+		
+	},
+
+	{
+		"id": "951",		"title": "Kindergarten Cop (1990)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/nKnHWwkXyvhzCYWm3FyRAv3qBrl.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
+		
+	},
+
+
+
 	{
 		"id": "280",
 		"title": "Terminator 2: Judgment Day (1991)",
