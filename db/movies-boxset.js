@@ -2,6 +2,32 @@ movies.push(
 
 	/* ---------------- Movie Sets ---------------- */
 
+	/* ---------------- JumanJi ---------------- */
+{ 		"id": "8844",		"title": "Jumanji (1995)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/bdHG5Mo83VPobeZZdlSz0Y7HQHB.jpg",
+		"category": "BoxSet",  "set": "Jumanji", 		"newAddition": false
+	},
+
+{ 		"id": "6795",		"title": "Zathura: A Space Adventure (2005)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/gDb5BW2NLqZ9cvg9nyzkZVvmgze.jpg",
+		"category": "BoxSet",  "set": "Jumanji", 		"newAddition": false
+	},
+
+{ 		"id": "353486",		"title": "Jumanji: Welcome to the Jungle (2017)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/qcVl1KHAZBMvfY3tui9tyMq87hA.jpg",
+		"category": "BoxSet",  "set": "Jumanji", 		"newAddition": false
+	},
+
+{ 		"id": "512200",		"title": "Jumanji: The Next Level (2019)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/2RyMYPKmlUcT4BkVmPIOUV4X2iC.jpg",
+		"category": "BoxSet",  "set": "Jumanji", 		"newAddition": false
+	},
+	{ 		"id": "1260649",		"title": "Jumanji: Open World (2026)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/eo1lbyYVkOcgAf3AsgKcLb5hOS1.jpg",
+		"category": ["Coming Soon", "BoxSet"], "set": "Jumanji", 		"newAddition": false
+	},
+
+
 /* ---------------- Angry Birds ---------------- */
 
 
