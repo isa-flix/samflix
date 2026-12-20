@@ -284,15 +284,25 @@ movies.push(
 		
 	},
 	
-
+	{
+		"id": "144336",		"title": "Sabotage (2014)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/ygG17WukZCidKm7wGM3Zzrr5WRi.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
 		
-
+	},
 {
 		"id": "138103",
 		"title": "The Expendables 3 (2014)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/utS5euWHlEdKBNnEFwjpZ2oGuhF.jpg",
 		"category": "BoxSet",
 		"set": ["The Expendables", "Arnold Schwarzenegger"]
+		
+	},
+	
+	{
+		"id": "287424",		"title": "Maggie (2015)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/twa9gXjocLM629sJrQYVtmF306R.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
 		
 	},
 
@@ -306,6 +316,37 @@ movies.push(
 	},
 
 	{
+		"id": "390051",		"title": "Aftermath (2017)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/25oWTCGqIik4gUTMidx3L8DI4Bt.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
+		
+	},
+	{
+		"id": "476070",		"title": "Wonders of the Sea (2017)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/wjFBCG2gs8so6OFQYVy9Y56yTfA.jpg",
+		"category": ["BoxSet", "Documentary"],		"set": "Arnold Schwarzenegger"
+		
+	},
+	{
+		"id": "412547",		"title": "Killing Gunther (2017)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/15WWLqT1W83xXFutbebZnDjqIxq.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
+		
+	},
+	{
+		"id": "463088",		"title": "The Game Changers (2019)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/eufF3xEif5EZ1gTjdubw3KWh9xU.jpg",
+		"category": ["BoxSet","Documentary"],		"set": "Arnold Schwarzenegger"
+		
+	},
+	{
+		"id": "428045",		"title": "Iron Mask (2019)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/nM6Mf4UIp8Uw6Jgw40WlY9OnQOS.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
+		
+	},
+
+	{
 		"id": "290859",
 		"title": "Terminator: Dark Fate (2019)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/vqzNJRH4YyquRiWxCCOH0aXggHI.jpg",
@@ -314,6 +355,18 @@ movies.push(
 		
 	},
 
+	{
+		"id": "1376434",		"title": "Predator: Killer of Killers (2025)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/2XDQa6EmFHSA37j1t0w88vpWqj9.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
+		
+	},
+
+		
+
+
+	
+	
 	
 {
 		"id": "299054",
