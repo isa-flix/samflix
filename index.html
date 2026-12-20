@@ -8,6 +8,11 @@
     <title>SamFlix</title>
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="stylesheet" href="style03.css">
+    
+    <link rel="manifest" href="./manifest.json">
+<meta name="theme-color" content="#11131d">
+<link rel="apple-touch-icon" href="./icon-192.png">
+    
     <script src="https://cdn.jsdelivr.net/npm/hls.js@latest" defer></script>
     
     <script src="movies.js" defer></script>
@@ -70,5 +75,13 @@
         <p>© <span id="footerYear"></span> SamFlix</p>
         <p>YOUR CINEMA. YOUR UNIVERSE.</p>
     </footer>
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('./sw.js');
+  }
+</script>
+
+
+
 </body>
 </html>
