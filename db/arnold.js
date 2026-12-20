@@ -147,6 +147,45 @@ movies.push(
 	},
 
 	{
+		"id": "11566",		"title": "Dave (1993)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/wIUuf1NFchdCJe833JBTiSMzqfv.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
+		
+	},
+	
+	{
+		"id": "9593",		"title": "Last Action Hero (1993)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/vkhEaWAv5j3qgrOGp3BgMeiYPKj.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
+		
+	},
+	{
+		"id": "5128",		"title": "Beretta's Island (1994)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/aRRAqFEp9hnbnEi5AH8Tl9Jrr1m.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
+		
+	},
+	{
+		"id": "36955",		"title": "True Lies (1994)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/pqdvCBDThAOjlA0XBzbNm7GvwpU.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
+		
+	},
+	{
+		"id": "6280",		"title": "Junior (1994)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/fKVUEtfWoX7RMlwxC6EOaXUk9KM.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
+		
+	},
+	{
+		"id": "9268",		"title": "Eraser (1996)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/1FUV5ZmEkbxvqwQW0az4tFFOSmo.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
+		
+	},
+	
+
+	{
 		"id": "296",
 		"title": "Terminator 3: Rise of the Machines (2003)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/vvevzdYIrk2636maNW4qeWmlPFG.jpg",
@@ -216,8 +255,13 @@ movies.push(
 		"category": "BoxSet",
 		"set": ["The Expendables", "Arnold Schwarzenegger"]
 		
-	}
-
+	},
+{
+		"id": "1137888",		"title": "The Man with the Bag (2026)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+		"category": ["BoxSet", "Movie"],			"set": ["The Expendables", "Arnold Schwarzenegger"],
+	"newAddition": true		
+	},
 	
 
 
