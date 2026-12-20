@@ -397,6 +397,84 @@ let seriesList = [
     },
   
   
+  /***********************************************************************
+  Star gate
+  *************************************************************************/
+        {
+        id: "Stargate-SG-1",
+        title: "Stargate SG-1 (1997)",
+          category: "Stargate",
+        img: "https://www.themoviedb.org/t/p/w600_and_h900_face/dQjmI7XxI47v8IM2MUysHG0LuU2.jpg",
+        tmdb_id: "4629",
+        seasons: [
+            { season: 1, episodes: 22 },
+            { season: 2, episodes: 22 },
+            { season: 3, episodes: 22 },
+            { season: 4, episodes: 22 },
+            { season: 5, episodes: 22 },
+            { season: 6, episodes: 22 },
+            { season: 7, episodes: 22 },
+            { season: 8, episodes: 20 },
+            { season: 9, episodes: 20 },            
+            { season: 10, episodes: 20 }
+            
+
+        ]
+    },
+
+  {
+        id: "Stargate-Atlantis",
+        title: "Stargate Atlantis (2004)",
+          category: "Stargate",
+        img: "https://www.themoviedb.org/t/p/w600_and_h900_face/l0JYr2iqwId6VOmCV8dHzlIM6Wd.jpg",
+        tmdb_id: "2290",
+        seasons: [
+            { season: 1, episodes: 20 },
+            { season: 2, episodes: 20 },
+            { season: 3, episodes: 20 },
+            { season: 4, episodes: 20 },
+            { season: 5, episodes: 20 }
+
+        ]
+    },
+
+{
+        id: "Stargate-Universe",
+        title: "Stargate Universe (2009)",
+          category: "Stargate",
+        img: "https://www.themoviedb.org/t/p/w600_and_h900_face/nq9ga7YkixdXx0QgDEJ0U19bSR8.jpg",
+        tmdb_id: "5148",
+        seasons: [
+            { season: 1, episodes: 20 },
+            { season: 2, episodes: 20 }
+
+        ]
+    },
+  
+{
+        id: "Stargate-Infinity",
+        title: "Stargate Infinity (2002)",
+          category: "Stargate",
+        img: "https://www.themoviedb.org/t/p/w600_and_h900_face/fvcZJmspoiAeWNYeVmjfExea1FY.jpg",
+        tmdb_id: "2580",
+        seasons: [
+            { season: 1, episodes: 26 }
+
+        ]
+    },
+
+  {
+        id: "Stargate-Origins",
+        title: "Stargate Origins (2018)",
+          category: "Stargate",
+        img: "https://www.themoviedb.org/t/p/w600_and_h900_face/esec4AKT1BVNeQbPMO9rCHHvSvd.jpg",
+        tmdb_id: "72925",
+        seasons: [
+            { season: 1, episodes: 10 }
+
+        ]
+    },
+
   
   /***********************************************************************
   Medieval Fantasy
