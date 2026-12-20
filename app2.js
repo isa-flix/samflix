@@ -67,7 +67,8 @@ function resolveStreamUrl(movie) {
 /* ---------------- DISPLAY COLLECTIONS ---------------- */
 const setPosters = {
     "Arnold Schwarzenegger": "https://upload.wikimedia.org/wikipedia/commons/2/2b/A._Schwarzenegger_%283x4_close_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "Marvel Universe":"db/22111.jpg"
+    "Marvel Universe":"db/22111.jpg",
+    "DC Universe": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/DC_Studios_logo.svg/500px-DC_Studios_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 };
 const categoryOrder = [
     "Coming Soon",
