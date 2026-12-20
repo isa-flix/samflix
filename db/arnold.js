@@ -183,14 +183,63 @@ movies.push(
 		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
 		
 	},
+	{
+		"id": "9279",		"title": "Jingle All the Way (1996)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/vhdLrQ3P2JxlxsTREUsr2nbtnjS.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
+		
+	},
+	{
+		"id": "415",		"title": "Batman & Robin (1997)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/i7hEUpDuMN2LOrCEifFyGSHZQSY.jpg",
+		"category": "BoxSet",		"set": ["Arnold Schwarzenegger", "DC Universe"]
+		
+	},
+	{
+		"id": "9946",		"title": "End of Days (1999)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/pY8FbKKl3VD0jRI1iDFrwN6alLa.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
+		
+	},
+	{
+		"id": "8452",		"title": "The 6th Day (2000)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/nlbB47qp1oxEtts9Ik3UYAwKWHM.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
+		
+	},
+	{
+		"id": "9884",		"title": "Collateral Damage (2002)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/x9UWbUn86gYEymrgbgrULuHgZuu.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
+		
+	},
 	
-
 	{
 		"id": "296",
 		"title": "Terminator 3: Rise of the Machines (2003)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/vvevzdYIrk2636maNW4qeWmlPFG.jpg",
 		"category": "BoxSet",
 		"set": ["Terminator", "Arnold Schwarzenegger"]
+		
+	},
+
+
+	{
+		"id": "10159",		"title": "The Rundown (2003)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/cwNeP2fz0vqNhmKIcSgLD0xc6g2.jpg",
+		"category": ["BoxSet","Movie"],		"set": "Arnold Schwarzenegger"
+		
+	},
+	{
+		"id": "10204",		"title": "Around the World in 80 Days (2004)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/bBiMw6Jtg8tSTcEq8jFV7qk9TRW.jpg",
+		"category": ["BoxSet","Movie"],		"set": "Arnold Schwarzenegger"
+		
+	},
+	{
+		"id": "64972",		"title": "The Kid & I (2005)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/a4rAglqEiT24iXMlb6MVy26I1ki.jpg",
+		"category": ["BoxSet","Movie"],		"set": "Arnold Schwarzenegger"
 		
 	},
 
@@ -202,6 +251,7 @@ movies.push(
 		"set": ["Terminator", "Arnold Schwarzenegger"]
 		
 	},
+
 {
 		"id": "27578",
 		"title": "The Expendables (2010)",
@@ -219,6 +269,23 @@ movies.push(
 		"set": ["The Expendables", "Arnold Schwarzenegger"]
 		
 	},
+
+	
+	{
+		"id": "76640",		"title": "The Last Stand (2013)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/3tP4r47v8v6mEj5X5RuG9y8Frbh.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
+		
+	},
+	{
+		"id": "107846",		"title": "Escape Plan (2013)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/qOZPLflxDqKogu9v9hYw3lolxGs.jpg",
+		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
+		
+	},
+	
+
+		
 
 {
 		"id": "138103",
