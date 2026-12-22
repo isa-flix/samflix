@@ -182,8 +182,22 @@ let seriesList = [
   /**********************************************************************
    Crime
 ******************************************************************/
-
 {
+        id: "midnight-at-pera-palace",
+        title: "Midnight at the Pera Palace (2022)",
+    category: "Crime",
+        img: "https://www.themoviedb.org/t/p/w600_and_h900_face/pINwmOZ0K0r3EZ6IvawxCzX4vPF.jpg",
+        tmdb_id: "157219",
+        seasons: [
+                { season: 1, episodes: 8 },
+                { season: 8, episodes: 8 }
+             ]
+    },
+
+
+  
+  
+  {
         id: "Dexter",
         title: "Dexter (2006)",
     category: "Crime",
