@@ -189,12 +189,7 @@ movies.push(
 		"category": "BoxSet",		"set": "Arnold Schwarzenegger"
 		
 	},
-	{
-		"id": "415",		"title": "Batman & Robin (1997)",
-		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/i7hEUpDuMN2LOrCEifFyGSHZQSY.jpg",
-		"category": "BoxSet",		"set": ["Arnold Schwarzenegger", "DC Universe"]
-		
-	},
+	
 	{
 		"id": "9946",		"title": "End of Days (1999)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/pY8FbKKl3VD0jRI1iDFrwN6alLa.jpg",
