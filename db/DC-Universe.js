@@ -1,0 +1,161 @@
+movies.push(
+/*2006*/	
+	{
+		"id": "1400940",		"title": "Clayface (2026)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+	},
+	{
+		"id": "1081003",		"title": "Supergirl (2026)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/uhzRnTW4DM13UQBvZP3eVNzQTuz.jpg",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+	},
+  /*2025*/
+	{
+		"id": "1061474",		"title": "Superman (2025)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/ombsmhYUqR4qqOLOxAyr5V8hbyv.jpg",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+		},
+  /*2024*/
+	{
+		"id": "889737",		"title": "Joker: Folie à Deux (2024)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/aciP8Km0waTLXEYf5ybFK5CSUxl.jpg",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+		},
+  /*2023*/
+	{
+		"id": "572802",		"title": "Aquaman and the Lost Kingdom (2023)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/7lTnXOy0iNtBAdRP3TZvaKJ77F6.jpg",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+			},
+	{
+		"id": "565770",		"title": "Blue Beetle (2023)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/mXLOHHc1Zeuwsl4xYKjKh2280oL.jpg",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+			},
+	{
+		"id": "298618",		"title": "The Flash (2023)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/rktDFPbfHfUbArZ6OOOKsXcv0Bm.jpg",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+			},
+	{
+		"id": "594767",		"title": "Shazam! Fury of the Gods (2023)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/3GrRgt6CiLIUXUtoktcv1g2iwT5.jpg",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+			},
+  /*2022*/
+  
+	{
+		"id": "436270",		"title": "Black Adam (2022)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/rCtreCr4xiYEWDQTebybolIh6Xe.jpg",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+			},
+  {
+		"id": "414906",		"title": "The Batman (2022)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/74xTEgt7R36Fpooo50r9T25onhq.jpg",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+			},
+  /*2021*/
+{
+		"id": "436969",		"title": "The Suicide Squad (2021)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/q61qEyssk2ku3okWICKArlAdhBn.jpg",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+		},
+  /*2020*/
+{
+		"id": "464052",		"title": "Wonder Woman 1984 (2020)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/8UlWHLMpgZm9bx6QYh0NFoq67TZ.jpg",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+		
+	},
+{
+		"id": "",		"title": "",
+		"img": "",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+		
+	},
+{
+		"id": "",		"title": "",
+		"img": "",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+		
+	},
+{
+		"id": "",		"title": "",
+		"img": "",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+		
+	},
+{
+		"id": "",		"title": "",
+		"img": "",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+		
+	},
+{
+		"id": "",		"title": "",
+		"img": "",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+		
+	},
+{
+		"id": "",		"title": "",
+		"img": "",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+		
+	},
+{
+		"id": "",		"title": "",
+		"img": "",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+		
+	},
+
+	/*************************/
+  	{
+		"id": "17918",		"title": "Swamp Thing (1982)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/hRgpTV76cAs4gkTADSjtmbD0smT.jpg",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+		
+	},
+
+  {
+		"id": "8536",		"title": "Superman II (1980)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/3xk5cno9BHcnwc97XO9k21aI1Zi.jpg",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+		
+	},
+
+  {
+		"id": "1924",		"title": "Superman (1978)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/d7px1FQxW4tngdACVRsCSaZq0Xl.jpg",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+			},
+
+  {
+		"id": "2661",		"title": "Batman (1966)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/zzoPxWHnPa0eyfkMLgwbNvdEcVF.jpg",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+			},
+
+  {
+		"id": "41800",		"title": "Superman and the Mole Men (1951)",
+		"img": "https://www.themoviedb.org/t/p/w1280/2zWramOLbIMfXSvXZJsUNasw27S.jpg",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+		
+	},
+// ...add the rest of your Marvel items here
+	/* ---------------- DC Universe ----------------
+	
+	{
+		"id": "",		"title": "",
+		"img": "https://www.themoviedb.org/t/p/w1280/2zWramOLbIMfXSvXZJsUNasw27S.jpg",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+		
+	},
+	
+	*/
+
+
+
+);
