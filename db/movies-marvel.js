@@ -203,7 +203,7 @@ movies.push(
 	{ 
 		"id": "1003596",		"title": "Avengers: Doomsday (2026)",
 		"img": "https://www.themoviedb.org/t/p/w1280/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-		"category": "BoxSet", "set": ["Avengers","Marvel Universe"], "newAddition": true
+		"category": "BoxSet", "set": ["Avengers","Marvel Universe", "X-Men"], "newAddition": true
 	}
 
 
