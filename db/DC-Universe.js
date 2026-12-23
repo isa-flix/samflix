@@ -112,8 +112,74 @@ movies.push(
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/5UsK3grJvtQrtzEgqNlDljJW96w.jpg",
 		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
 		},
+	{
+		"id": "49521",		"title": "Man of Steel (2013)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/8GFtkImmK0K1VaUChR0n9O61CFU.jpg",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+		},
+	
+	{
+		"id": "49026",		"title": "The Dark Knight Rises (2012)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/hr0L2aueqlP2BYUblTTjmtn0hw4.jpg",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+		},
+	
+	{
+		"id": "44912",		"title": "Green Lantern (2011)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/fj21HwUprqjjwTdkKC1XZurRSpV.jpg",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+		},
+	
+	{
+		"id": "20533",		"title": "Jonah Hex (2010)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/xwAdu0lOO2Y5sXjK87glhJg3c6r.jpg",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+		},
+	
+	{
+		"id": "13183",		"title": "Watchmen (2009)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/aVURelN3pM56lFM7Dgfs5TixcIf.jpg",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+		},
+	
+	{
+		"id": "155",		"title": "The Dark Knight (2008)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+		},
+	
+	{
+		"id": "1452",		"title": "Superman Returns (2006)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/385XwTQZDpRX2d3kxtnpiLrjBXw.jpg",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+		},
+	
+	{
+		"id": "272",		"title": "Batman Begins (2005)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/sPX89Td70IDDjVr85jdSBb4rWGr.jpg",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+		},
+	
+	{
+		"id": "561",		"title": "Constantine (2005)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/vPYgvd2MwHlxTamAOjwVQp4qs1W.jpg",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+		},
+	
+	{
+		"id": "314",		"title": "Catwoman (2004)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/pvnPgukFyEKgCzyOxyLiwyZ8T1C.jpg",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+		},
+	
 		
-
+/***************************/
+	{
+		"id": "415",		"title": "Batman & Robin (1997)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/i7hEUpDuMN2LOrCEifFyGSHZQSY.jpg",
+		"category": "BoxSet",		"set": ["Arnold Schwarzenegger", "DC Universe"]
+		
+	},
 	/*************************/
   	{
 		"id": "17918",		"title": "Swamp Thing (1982)",
