@@ -69,47 +69,50 @@ movies.push(
 		
 	},
 {
-		"id": "",		"title": "",
-		"img": "",
+		"id": "495764",		"title": "Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn) (2020)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/h4VB6m0RwcicVEZvzftYZyKXs6K.jpg",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+		
+	},
+	/*2019*/
+{
+		"id": "475557",		"title": "Joker (2019)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg",
+		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+			},
+{
+		"id": "287947",		"title": "Shazam! (2019)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/xnopI5Xtky18MPhK40cZAGAOVeV.jpg",
 		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
 		
 	},
 {
-		"id": "",		"title": "",
-		"img": "",
+		"id": "297802",		"title": "Aquaman (2018)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/ufl63EFcc5XpByEV2Ecdw6WJZAI.jpg",
 		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
 		
 	},
 {
-		"id": "",		"title": "",
-		"img": "",
+		"id": "141052",		"title": "Justice League (2017)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/eifGNCSDuxJeS1loAXil5bIGgvC.jpg",
 		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
-		
-	},
+			},
 {
-		"id": "",		"title": "",
-		"img": "",
+		"id": "297762",		"title": "Wonder Woman (2017)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/lTAmu88GzRysbbA85ib2KB1jLGg.jpg",
 		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
-		
-	},
+			},
 {
-		"id": "",		"title": "",
-		"img": "",
+		"id": "297761",		"title": "Suicide Squad (2016)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/sk3FZgh3sRrmr8vyhaitNobMcfh.jpg",
 		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
-		
-	},
-{
-		"id": "",		"title": "",
-		"img": "",
+		},
+	{
+		"id": "209112",		"title": "Batman v Superman: Dawn of Justice (2016)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/5UsK3grJvtQrtzEgqNlDljJW96w.jpg",
 		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
+		},
 		
-	},
-{
-		"id": "",		"title": "",
-		"img": "",
-		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
-		
-	},
 
 	/*************************/
   	{
@@ -149,10 +152,9 @@ movies.push(
 	
 	{
 		"id": "",		"title": "",
-		"img": "https://www.themoviedb.org/t/p/w1280/2zWramOLbIMfXSvXZJsUNasw27S.jpg",
+		"img": "",
 		"category": "BoxSet",		"set": "DC Universe",    "newAddition": false	    
-		
-	},
+		},
 	
 	*/
 
