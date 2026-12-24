@@ -7,6 +7,9 @@ function getProviderURL(s, season, episode) {
     switch (current.provider) {
 
         case "vidsrcme":
+            return `https://vidsrc.pro/embed/tv?tmdb=${s.tmdb_id}&season=${season}&episode=${episode}`;
+
+        case "vidsrcme":
             return `https://vidsrc.me/embed/tv?tmdb=${s.tmdb_id}&season=${season}&episode=${episode}`;
 
         case "2embed":
