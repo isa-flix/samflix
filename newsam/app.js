@@ -46,9 +46,7 @@ case "vidsrcembed":
             return `https://vidsrc.pro/embed/tv?tmdb=${s.tmdb_id}&season=${season}&episode=${episode}`;
 
             
-        case "2embed":
-            return `https://www.2embed.cc/embed/tv?tmdb=${s.tmdb_id}&season=${season}&episode=${episode}`;
-
+     
         case "flixhq":
             return `https://flixhq.to/embed/tv?tmdb=${s.tmdb_id}&season=${season}&episode=${episode}`;
 
@@ -59,7 +57,9 @@ case "vidsrcembed":
 
 /* AUTO FALLBACK */
 function autoFallback() {
-    const providers = ["vidsrcme", "2embed", "flixhq"];
+    const providers = [
+        "vidsrcme", "2embed", "flixhq", "vidlink", "embedsu","autoembed","multiembed","vidsrccc", "vidsrcto", "vidsrcembed"
+    ];
     let index = providers.indexOf(current.provider);
 
     if (index < providers.length - 1) {
