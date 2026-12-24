@@ -12,7 +12,7 @@ const PROVIDERS = [
 ];
 
 let current = {
-    provider: "vidlink" // default provider
+    provider: "vidsrcme" // default provider
 };
 
 /* PROVIDER URL BUILDER */
