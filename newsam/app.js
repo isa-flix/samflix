@@ -5,13 +5,47 @@ let current = {
 /* PROVIDER URL BUILDER */
 function getProviderURL(s, season, episode) {
     switch (current.provider) {
-
-        case "vidsrcme":
-            return `https://vidsrc.pro/embed/tv?tmdb=${s.tmdb_id}&season=${season}&episode=${episode}`;
-
+/* some more servers
+        https://vidlink.pro
+        https://embed.su/embed/tv/{id}/{s}/{e}
+        https://autoembed.cc/tv/tmdb/{id}-{s}-{e}
+  
+        */
         case "vidsrcme":
             return `https://vidsrc.me/embed/tv?tmdb=${s.tmdb_id}&season=${season}&episode=${episode}`;
 
+/*google servers*/
+
+case "vidlink":
+    return `https://vidlink.pro{s.tmdb_id}/${season}/${episode}`;
+
+case "embedsu":
+    return `https://embed.su{s.tmdb_id}/${season}/${episode}`;
+
+case "autoembed":
+    return `https://autoembed.cc{s.tmdb_id}-${season}-${episode}`;
+
+case "multiembed":
+    return `https://multiembed.mov{s.tmdb_id}&tmdb=1&s=${season}&e=${episode}`;
+
+case "2embed":
+    return `https://2embed.cc{s.tmdb_id}&s=${season}&e=${episode}`;
+
+case "vidsrccc":
+    return `https://vidsrc.cc{s.tmdb_id}/${season}/${episode}`;
+
+case "vidsrcto":
+    return `https://vidsrc.to{s.tmdb_id}/${season}/${episode}`;
+
+case "vidsrcembed":
+    return `https://vidsrc-embed.su{s.tmdb_id}/${season}/${episode}`;
+
+
+            
+        case "vidsrcpro":
+            return `https://vidsrc.pro/embed/tv?tmdb=${s.tmdb_id}&season=${season}&episode=${episode}`;
+
+            
         case "2embed":
             return `https://www.2embed.cc/embed/tv?tmdb=${s.tmdb_id}&season=${season}&episode=${episode}`;
 
