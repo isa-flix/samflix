@@ -54,7 +54,10 @@ let seriesList = [
                   img: "https://www.themoviedb.org/t/p/w600_and_h900_face/66wkm14IWdrY5LaKZDAbkD2T9Jt.jpg",
         tmdb_id: "226688",
         seasons: [
-                { season: 1, episodes: 136 }
+                { season: 1, episodes: 51 },
+           { season: 2, episodes: 49 },
+           { season: 3, episodes: 34 },
+           { season: 4, episodes: 12 }
                 
              ]
     },
@@ -91,7 +94,8 @@ let seriesList = [
         img: "https://www.themoviedb.org/t/p/w600_and_h900_face/xyVpiSZNA2fYJUuuagkqiSHJqjr.jpg",
         tmdb_id: "224263",
         seasons: [
-            { season: 1, episodes: 10 }
+            { season: 1, episodes: 10 },
+          { season: 1, episodes: 8 }
         ]
     },
 
@@ -844,7 +848,8 @@ let seriesList = [
                 { season: 1, episodes: 8 },
           { season: 2, episodes: 8 },
           { season: 3, episodes: 8 },
-          { season: 4, episodes: 8 }
+          { season: 4, episodes: 8 },
+          { season: 5, episodes: 8 }
                 
              ]
     },
