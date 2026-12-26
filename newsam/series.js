@@ -6,6 +6,22 @@ let seriesList = [
   /**********************************************************************
    Kids
 ******************************************************************/
+
+{
+        id: "harry-potter",
+        title: "Harry Potter (2026)",
+        category: "Kids",
+        img: "https://www.themoviedb.org/t/p/w600_and_h900_face/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
+        tmdb_id: "224377",
+        seasons: [
+                { season: 1, episodes: 8 }
+                
+             ]
+    },
+
+
+
+
   
   {
         id: "knuckles",
