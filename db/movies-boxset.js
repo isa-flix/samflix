@@ -2,6 +2,22 @@ movies.push(
 
 	/* ---------------- Movie Sets ---------------- */
 
+
+	/* ---------------- BeeKeeper ---------------- */
+	{ 
+		"id": "866398",		"title": "The Beekeeper (2024)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/A7EByudX0eOzlkQ2FIbogzyazm2.jpg",
+		"category": "BoxSet", "set": "Beekeeper",		"newAddition": false
+	},
+
+{ 
+		"id": "1440769",		"title": "The Beekeeper 2 (2027)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg",
+		"category": ["Coming Soon", "BoxSet"], "set": "Beekeeper",		"newAddition": false
+	},
+
+
+	
 	/* ---------------- JumanJi ---------------- */
 { 		"id": "8844",		"title": "Jumanji (1995)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/bdHG5Mo83VPobeZZdlSz0Y7HQHB.jpg",
