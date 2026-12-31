@@ -52,6 +52,13 @@ let movies = [
 
 	
 	/* ---------------- Kids ---------------- */
+	
+	{ 
+		"id": "940009",		"title": "Ray Gunn (2026)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+		"category": "Kids",		"newAddition": true
+	},
+
 	{ 
 		"id": "1117898",		"title": "The Cat in the Hat (2026)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
