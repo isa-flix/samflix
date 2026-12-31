@@ -19,77 +19,78 @@ movies.push(
 
 	
 	/* ---------------- JumanJi ---------------- */
-{ 		"id": "8844",		"title": "Jumanji (1995)",
-		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/bdHG5Mo83VPobeZZdlSz0Y7HQHB.jpg",
+
+	{ 		"id": "1260649",		"title": "Jumanji: Open World (2026)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/eo1lbyYVkOcgAf3AsgKcLb5hOS1.jpg",
+		"category": "BoxSet", "set": "Jumanji", 		"newAddition": true
+	},
+
+	{ 		"id": "512200",		"title": "Jumanji: The Next Level (2019)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/2RyMYPKmlUcT4BkVmPIOUV4X2iC.jpg",
 		"category": "BoxSet",  "set": "Jumanji", 		"newAddition": false
 	},
 
-{ 		"id": "6795",		"title": "Zathura: A Space Adventure (2005)",
-		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/gDb5BW2NLqZ9cvg9nyzkZVvmgze.jpg",
-		"category": "BoxSet",  "set": "Jumanji", 		"newAddition": false
-	},
-
-{ 		"id": "353486",		"title": "Jumanji: Welcome to the Jungle (2017)",
+	{ 		"id": "353486",		"title": "Jumanji: Welcome to the Jungle (2017)",
 		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/qcVl1KHAZBMvfY3tui9tyMq87hA.jpg",
 		"category": "BoxSet",  "set": "Jumanji", 		"newAddition": false
 	},
 
-{ 		"id": "512200",		"title": "Jumanji: The Next Level (2019)",
-		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/2RyMYPKmlUcT4BkVmPIOUV4X2iC.jpg",
+	{ 		"id": "6795",		"title": "Zathura: A Space Adventure (2005)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/gDb5BW2NLqZ9cvg9nyzkZVvmgze.jpg",
 		"category": "BoxSet",  "set": "Jumanji", 		"newAddition": false
 	},
-	{ 		"id": "1260649",		"title": "Jumanji: Open World (2026)",
-		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/eo1lbyYVkOcgAf3AsgKcLb5hOS1.jpg",
-		"category": ["Coming Soon", "BoxSet"], "set": "Jumanji", 		"newAddition": false
+
+	{ 		"id": "8844",		"title": "Jumanji (1995)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/bdHG5Mo83VPobeZZdlSz0Y7HQHB.jpg",
+		"category": "BoxSet",  "set": "Jumanji", 		"newAddition": false
 	},
 
-
 /* ---------------- Angry Birds ---------------- */
-
+		 { 		"id": "1300926",		"title": "The Angry Birds Movie 3 (2026)",
+		"img": "https://www.themoviedb.org/t/p/w1280/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+		"category": ["Kids", "BoxSet"], "set": "Angry Birds", 		"newAddition": true
+	},
+		{ "id": "454640", "title": "The Angry Birds Movie 2 (2019)",
+		 "img": "https://www.themoviedb.org/t/p/w1280/ebe8hJRCwdflNQbUjRrfmqtUiNi.jpg",
+		 "newAddition": false, "category": "BoxSet", "set": "Angry Birds" },
 
 		{ 
 			"id": "153518", "title": "The Angry Birds Movie (2016)",
 		 "img": "https://www.themoviedb.org/t/p/w1280/iOH0fEFtV9z9rZp9zmBFGGeWicv.jpg",
 		 "newAddition": false, "category": "BoxSet", "set": "Angry Birds" },
-		{ "id": "454640", "title": "The Angry Birds Movie 2 (2019)",
-		 "img": "https://www.themoviedb.org/t/p/w1280/ebe8hJRCwdflNQbUjRrfmqtUiNi.jpg",
-		 "newAddition": false, "category": "BoxSet", "set": "Angry Birds" },
-		 { 		"id": "1300926",		"title": "The Angry Birds Movie 3 (2026)",
-		"img": "https://www.themoviedb.org/t/p/w1280/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-		"category": ["Kids", "BoxSet"], "set": "Angry Birds", 		"newAddition": true
-	},
-
 	
 	/* ---------------- Home Alone ---------------- */
 
-
-		{ "id": "771", "title": "Home Alone (1990)",
-		 "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
-		 "newAddition": false, "category": "BoxSet", "set": "Home Alone" },
-		{ "id": "772", "title": "Home Alone 2: Lost in New York (1992)",
-		 "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg",
-		 "newAddition": false, "category": "BoxSet", "set": "Home Alone" },
-		{ "id": "9714", "title": "Home Alone 3 (1997)",
-		 "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/6uOadrCfle0n2LOOxHbgWEdnrm2.jpg",
-		 "newAddition": false, "category": "BoxSet", "set": "Home Alone" },
-		{ "id": "12536", "title": "Home Alone 4 (2002)",
-		 "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/qRktvMOO2QaCL7gvNyvZDoxPOZj.jpg",
-		 "newAddition": false, "category": "BoxSet", "set": "Home Alone" },
-		{ "id": "134375", "title": "Home Alone: The Holiday Heist (2012)",
-		 "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/aP6NPJeiv30d82lZF1baZ3qRBcZ.jpg",
-		 "newAddition": false, "category": "BoxSet", "set": "Home Alone" },
 		{ "id": "654974", "title": "Home Sweet Home Alone (2021)",
 		 "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/fP3VvqUjEBjawxZHL4sYCq2ZdJD.jpg",
 		 "newAddition": false, "category": "BoxSet", "set": "Home Alone" },
-		
+
+	{ "id": "134375", "title": "Home Alone: The Holiday Heist (2012)",
+		 "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/aP6NPJeiv30d82lZF1baZ3qRBcZ.jpg",
+		 "newAddition": false, "category": "BoxSet", "set": "Home Alone" },
+
+	{ "id": "12536", "title": "Home Alone 4 (2002)",
+		 "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/qRktvMOO2QaCL7gvNyvZDoxPOZj.jpg",
+		 "newAddition": false, "category": "BoxSet", "set": "Home Alone" },
+
+	{ "id": "9714", "title": "Home Alone 3 (1997)",
+		 "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/6uOadrCfle0n2LOOxHbgWEdnrm2.jpg",
+		 "newAddition": false, "category": "BoxSet", "set": "Home Alone" },
+
+	{ "id": "772", "title": "Home Alone 2: Lost in New York (1992)",
+		 "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg",
+		 "newAddition": false, "category": "BoxSet", "set": "Home Alone" },
+		{ "id": "771", "title": "Home Alone (1990)",
+		 "img": "https://www.themoviedb.org/t/p/w600_and_h900_face/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
+		 "newAddition": false, "category": "BoxSet", "set": "Home Alone" },
 
 	
 /*-------------Dune---------------------*/
+
 	{
-		"id": "438631",		"title": "Dune (2021)",
-		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
-		"category": "BoxSet",
-		"set": "Dune"
+		"id": "1170608",		"title": "Dune: Part Three (2026)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+		"category": "BoxSet", "set": "Dune", 		"newAddition": true
 	},
 	{
 		"id": "693134",		"title": "Dune: Part Two (2024)",
@@ -97,10 +98,11 @@ movies.push(
 		"category": "BoxSet",
 		"set": "Dune"
 	},
-		{
-		"id": "1170608",		"title": "Dune: Part Three (2026)",
-		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-		"category": "BoxSet", "set": "Dune", 		"newAddition": true
+	{
+		"id": "438631",		"title": "Dune (2021)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
+		"category": "BoxSet",
+		"set": "Dune"
 	},
 	{
 		"id": "841",	"title": "Dune (1984)",
