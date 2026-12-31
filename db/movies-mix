@@ -2,7 +2,23 @@ movies.push(
 
   /* ---------------- Movies ---------------- */
 
-	
+	{ 
+		"id": "1421903",		"title": "Werwulf (2026)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+		"category": "Movie",		"newAddition": true
+	},
+	{ 
+		"id": "1567605",		"title": "Ebenezer (2026)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+		"category": "Movie",		"newAddition": true
+	},
+
+	{ 
+		"id": "1248832",		"title": "Digger (2026)",
+		"img": "https://www.themoviedb.org/t/p/w600_and_h900_face/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+		"category": "Movie",		"newAddition": true
+	},
+
 	
 	{ 
 		"id": "262500",		"title": "Insurgent (2015)",
