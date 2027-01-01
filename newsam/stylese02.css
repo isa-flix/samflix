@@ -1,20 +1,20 @@
 /* ==========================================
-   SAMFLIX CINEMA NEXUS — OBSIDIAN GOLD EDITION
-   SERIES EDITION
+   SAMFLIX CINEMA NEXUS — DAYLIGHT STUDIO EDITION
+   SERIES EDITION (LIGHT THEME)
 ========================================== */
 
 :root {
-    --bg-base: #090b10;
-    --bg-surface: #121622;
-    --bg-elevated: #1a2032;
-    --gold: #f59e0b;
-    --gold-bright: #fbbf24;
-    --amber-glow: rgba(245, 158, 11, 0.32);
-    --ice: #38bdf8;
-    --text-main: #f8fafc;
-    --text-muted: #94a3b8;
-    --border-subtle: rgba(255, 255, 255, 0.08);
-    --border-gold: rgba(245, 158, 11, 0.45);
+    --bg-canvas: #f3f5fa;
+    --bg-card: #ffffff;
+    --bg-soft: #e9edf5;
+    --ink-primary: #0f172a;
+    --ink-secondary: #475569;
+    --accent: #e11d48;
+    --accent-secondary: #4f46e5;
+    --accent-glow: rgba(225, 29, 72, 0.25);
+    --border-light: rgba(15, 23, 42, 0.08);
+    --shadow-card: 0 8px 24px rgba(15, 23, 42, 0.06);
+    --shadow-hover: 0 18px 36px rgba(15, 23, 42, 0.14);
 }
 
 * {
@@ -29,19 +29,18 @@ html {
 
 body {
     font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
-    color: var(--text-main);
-    background-color: var(--bg-base);
+    color: var(--ink-primary);
+    background-color: var(--bg-canvas);
     background-image:
-        radial-gradient(circle at 12% 0%, rgba(245, 158, 11, 0.14) 0%, transparent 42%),
-        radial-gradient(circle at 88% 18%, rgba(56, 189, 248, 0.12) 0%, transparent 45%),
-        radial-gradient(circle at 50% 100%, rgba(15, 23, 42, 0.9) 0%, transparent 60%);
+        radial-gradient(circle at 10% 0%, rgba(225, 29, 72, 0.07) 0%, transparent 40%),
+        radial-gradient(circle at 90% 10%, rgba(79, 70, 229, 0.08) 0%, transparent 45%);
     background-attachment: fixed;
     min-height: 100vh;
     overflow-x: hidden;
     line-height: 1.5;
 }
 
-/* SUBTLE CINEMA VIGNETTE & DOT MATRIX */
+/* SUBTLE ARCHITECTURAL DOT GRID */
 
 body::before {
     content: "";
@@ -49,11 +48,11 @@ body::before {
     inset: 0;
     z-index: -1;
     pointer-events: none;
-    background-image: radial-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px);
-    background-size: 28px 28px;
+    background-image: radial-gradient(rgba(15, 23, 42, 0.06) 1px, transparent 1px);
+    background-size: 26px 26px;
 }
 
-/* CUSTOM SCROLLBAR */
+/* SCROLLBAR */
 
 ::-webkit-scrollbar {
     width: 8px;
@@ -61,20 +60,16 @@ body::before {
 }
 
 ::-webkit-scrollbar-track {
-    background: var(--bg-base);
+    background: var(--bg-canvas);
 }
 
 ::-webkit-scrollbar-thumb {
-    background: linear-gradient(180deg, var(--gold), #b45309);
+    background: linear-gradient(180deg, var(--accent), var(--accent-secondary));
     border-radius: 999px;
 }
 
-::-webkit-scrollbar-thumb:hover {
-    background: var(--gold-bright);
-}
-
 /* ==========================================
-   NAVBAR & LOGO
+   STICKY GLASS NAVBAR & LOGO
 ========================================== */
 
 .navbar {
@@ -86,12 +81,12 @@ body::before {
     padding: 16px 32px;
     position: sticky;
     top: 0;
-    z-index: 900;
-    background: rgba(9, 11, 16, 0.82);
-    backdrop-filter: blur(20px);
-    -webkit-backdrop-filter: blur(20px);
-    border-bottom: 1px solid var(--border-subtle);
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-bottom: 1px solid var(--border-light);
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
 }
 
 .logo {
@@ -99,11 +94,10 @@ body::before {
     font-weight: 900;
     letter-spacing: -1px;
     text-transform: uppercase;
-    background: linear-gradient(135deg, #ffffff 10%, var(--gold-bright) 55%, #d97706 100%);
+    background: linear-gradient(120deg, var(--accent) 0%, var(--accent-secondary) 100%);
     background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
-    filter: drop-shadow(0 2px 14px rgba(245, 158, 11, 0.3));
     cursor: pointer;
     transition: transform 0.25s ease, filter 0.25s ease;
     user-select: none;
@@ -111,45 +105,73 @@ body::before {
 
 .logo:hover {
     transform: scale(1.03);
-    filter: drop-shadow(0 4px 20px rgba(251, 191, 36, 0.55));
+    filter: drop-shadow(0 4px 12px rgba(225, 29, 72, 0.25));
 }
 
-/* NAVIGATION BUTTONS */
+/* ==========================================
+   NAVBAR BUTTONS (WITH FULL HOVER & CLICK EFFECTS)
+========================================== */
 
 .nav-buttons {
-    position: fixed;
-    top: 14px;
-    left: 280px;
     display: flex;
+    align-items: center;
     flex-wrap: wrap;
     gap: 10px;
-    z-index: 9999;
+    z-index: 1001;
 }
 
 .nav-buttons a {
+    position: relative;
+    overflow: hidden;
     display: inline-flex;
     justify-content: center;
     align-items: center;
     gap: 6px;
-    padding: 9px 18px;
-    background: rgba(255, 255, 255, 0.04);
-    color: var(--text-main);
+    padding: 10px 20px;
+    background: var(--bg-card);
+    color: var(--ink-primary);
     text-decoration: none;
     border-radius: 999px;
-    border: 1px solid var(--border-subtle);
+    border: 1px solid rgba(15, 23, 42, 0.12);
     font-size: 14px;
-    font-weight: 600;
-    letter-spacing: 0.3px;
-    backdrop-filter: blur(12px);
-    transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+    transition:
+        transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+        color 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+    z-index: 1;
+}
+
+/* Sliding Gradient Fill Layer */
+.nav-buttons a::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg, var(--accent), var(--accent-secondary));
+    opacity: 0;
+    transform: scaleX(0.85);
+    transition: opacity 0.25s ease, transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    z-index: -1;
 }
 
 .nav-buttons a:hover {
-    background: linear-gradient(135deg, var(--gold), #d97706);
-    color: #090b10;
-    border-color: var(--gold-bright);
-    transform: translateY(-2px);
-    box-shadow: 0 8px 22px var(--amber-glow);
+    color: #ffffff;
+    border-color: transparent;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 22px var(--accent-glow);
+}
+
+.nav-buttons a:hover::before {
+    opacity: 1;
+    transform: scaleX(1);
+}
+
+.nav-buttons a:active {
+    transform: translateY(0) scale(0.96);
+    box-shadow: 0 4px 10px var(--accent-glow);
 }
 
 /* ==========================================
@@ -164,10 +186,9 @@ h1 {
     margin: 28px 32px 12px;
     font-size: 24px;
     font-weight: 800;
-    letter-spacing: 0.4px;
-    color: var(--text-main);
-    background: linear-gradient(90deg, rgba(245, 158, 11, 0.12) 0%, transparent 65%);
-    border-left: 4px solid var(--gold);
+    color: var(--ink-primary);
+    background: linear-gradient(90deg, rgba(225, 29, 72, 0.09) 0%, rgba(255, 255, 255, 0) 70%);
+    border-left: 5px solid var(--accent);
     border-radius: 0 12px 12px 0;
 }
 
@@ -190,29 +211,19 @@ h1 {
     cursor: pointer;
     text-align: center;
     font-size: 13.5px;
-    font-weight: 600;
-    color: var(--text-main);
-    background: var(--bg-surface);
-    border: 1px solid var(--border-subtle);
+    font-weight: 700;
+    color: var(--ink-primary);
+    background: var(--bg-card);
+    border: 1px solid var(--border-light);
     border-radius: 16px;
     padding-bottom: 12px;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    box-shadow: var(--shadow-card);
     transition:
         transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
         border-color 0.35s ease,
         box-shadow 0.35s ease,
-        background-color 0.35s ease;
+        color 0.25s ease;
     animation: cardFadeUp 0.45s ease both;
-}
-
-/* Top Sheen Highlight on Cards */
-.card::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    border-radius: 16px;
-    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
-    pointer-events: none;
 }
 
 .card img {
@@ -222,39 +233,34 @@ h1 {
     height: auto;
     object-fit: cover;
     margin-bottom: 10px;
-    border-bottom: 1px solid var(--border-subtle);
+    border-bottom: 1px solid var(--border-light);
     transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), filter 0.35s ease;
 }
 
 .card:hover {
     transform: translateY(-8px) scale(1.025);
-    background: var(--bg-elevated);
-    border-color: var(--gold);
-    color: var(--gold-bright);
-    box-shadow:
-        0 18px 38px rgba(0, 0, 0, 0.6),
-        0 0 24px rgba(245, 158, 11, 0.22);
+    border-color: var(--accent);
+    color: var(--accent);
+    box-shadow: var(--shadow-hover);
 }
 
 .card:hover img {
     transform: scale(1.06);
-    filter: contrast(1.06) brightness(1.08);
+    filter: contrast(1.04) saturate(1.08);
 }
 
 /* ==========================================
-   THEATER PLAYER STAGE
+   VIDEO PLAYER STAGE
 ========================================== */
 
 #player {
     max-width: 1280px;
     margin: 24px auto;
-    padding: 20px;
-    background: linear-gradient(180deg, rgba(18, 22, 34, 0.92), rgba(9, 11, 16, 0.96));
-    border: 1px solid rgba(245, 158, 11, 0.25);
+    padding: 18px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-light);
     border-radius: 22px;
-    box-shadow:
-        0 24px 60px rgba(0, 0, 0, 0.7),
-        0 0 40px rgba(245, 158, 11, 0.08);
+    box-shadow: 0 20px 50px rgba(15, 23, 42, 0.1);
 }
 
 video,
@@ -264,10 +270,10 @@ iframe {
     aspect-ratio: 16 / 9;
     height: auto;
     max-height: 75vh;
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    border: none;
     border-radius: 14px;
-    background: #000000;
-    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.8);
+    background: #090b10;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.18);
 }
 
 /* ==========================================
@@ -282,21 +288,21 @@ iframe {
     align-items: center;
     flex-wrap: wrap;
     gap: 12px;
-    background: rgba(18, 22, 34, 0.85);
-    backdrop-filter: blur(14px);
-    border: 1px solid var(--border-subtle);
+    background: var(--bg-card);
+    border: 1px solid var(--border-light);
     border-radius: 16px;
+    box-shadow: var(--shadow-card);
 }
 
 .controls select,
 select {
     padding: 10px 16px;
-    background: var(--bg-elevated);
-    color: var(--text-main);
-    border: 1px solid var(--border-gold);
+    background: var(--bg-canvas);
+    color: var(--ink-primary);
+    border: 1px solid rgba(15, 23, 42, 0.15);
     border-radius: 10px;
     font-size: 14px;
-    font-weight: 600;
+    font-weight: 700;
     cursor: pointer;
     outline: none;
     transition: border-color 0.2s ease, box-shadow 0.2s ease;
@@ -305,17 +311,17 @@ select {
 .controls select:hover,
 select:hover,
 select:focus {
-    border-color: var(--gold-bright);
-    box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.18);
+    border-color: var(--accent-secondary);
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
 }
 
 /* GENERAL BUTTONS */
 
 button {
     padding: 10px 18px;
-    color: var(--text-main);
-    background: var(--bg-elevated);
-    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: var(--ink-primary);
+    background: var(--bg-canvas);
+    border: 1px solid rgba(15, 23, 42, 0.14);
     border-radius: 10px;
     font-size: 14px;
     font-weight: 700;
@@ -324,11 +330,15 @@ button {
 }
 
 button:hover {
-    background: linear-gradient(135deg, var(--gold), #d97706);
-    color: #090b10;
-    border-color: var(--gold-bright);
+    background: linear-gradient(120deg, var(--accent), var(--accent-secondary));
+    color: #ffffff;
+    border-color: transparent;
     transform: translateY(-2px);
-    box-shadow: 0 6px 18px var(--amber-glow);
+    box-shadow: 0 8px 18px var(--accent-glow);
+}
+
+button:active {
+    transform: translateY(0) scale(0.97);
 }
 
 /* ==========================================
@@ -347,31 +357,32 @@ button:hover {
 .ep-btn {
     position: relative;
     overflow: hidden;
-    background: var(--bg-surface);
-    color: var(--text-main);
+    background: var(--bg-card);
+    color: var(--ink-primary);
     padding: 12px 10px;
     border-radius: 12px;
-    border: 1px solid var(--border-subtle);
+    border: 1px solid var(--border-light);
     cursor: pointer;
     text-align: center;
     font-size: 13px;
     font-weight: 700;
+    box-shadow: 0 3px 10px rgba(15, 23, 42, 0.04);
     transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .ep-btn:hover {
-    background: var(--bg-elevated);
-    border-color: var(--ice);
-    color: var(--ice);
+    background: #ffffff;
+    border-color: var(--accent-secondary);
+    color: var(--accent-secondary);
     transform: translateY(-3px);
-    box-shadow: 0 8px 20px rgba(56, 189, 248, 0.18);
+    box-shadow: 0 10px 20px rgba(79, 70, 229, 0.14);
 }
 
 .ep-btn.active {
-    background: linear-gradient(135deg, var(--gold), #d97706);
-    color: #090b10;
-    border-color: var(--gold-bright);
-    box-shadow: 0 6px 22px var(--amber-glow);
+    background: linear-gradient(120deg, var(--accent), var(--accent-secondary));
+    color: #ffffff;
+    border-color: transparent;
+    box-shadow: 0 8px 20px var(--accent-glow);
 }
 
 .ep-btn img {
@@ -404,20 +415,13 @@ button:hover {
 }
 
 /* ==========================================
-   TABLET RESPONSIVE
+TABLET RESPONSIVE
 ========================================== */
-
 @media (max-width: 950px) {
-    .navbar {
-        padding: 14px 20px;
-    }
-
-    .nav-buttons {
-        left: auto;
-        right: 20px;
-    }
-
-    h1 {
+.navbar {
+padding: 14px 20px;
+}
+h1 {
 margin: 22px 20px 10px;
 font-size: 21px;
 }
@@ -445,12 +449,11 @@ padding: 12px 14px;
 font-size: 22px;
 }
 .nav-buttons {
-position: static;
 gap: 6px;
 justify-content: flex-end;
 }
 .nav-buttons a {
-padding: 7px 12px;
+padding: 7px 13px;
 font-size: 12px;
 }
 h1 {
@@ -495,7 +498,7 @@ padding: 8px 6px;
 @media (prefers-reduced-motion: reduce) {
 *,
 *::before,
-  *::after {
+*::after {
 animation-duration: 0.01ms !important;
 transition-duration: 0.01ms !important;
 }
