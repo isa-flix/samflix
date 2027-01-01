@@ -21,7 +21,16 @@
             <a href="https://isa-flix.github.io/samflix/Oldsam/" title="Server Stream">🖥️ Server</a>
             <a href="https://isa-flix.github.io/samflix/LiveTV/" title="Live TV">📡 LIVE TV</a>
         </nav>
-     
+        <!-- NEW: Search Input -->
+    <div class="search-box">
+        <input 
+            type="search" 
+            id="searchInput" 
+            placeholder="Search series..." 
+            aria-label="Search series"
+            oninput="handleSearch(this.value)"
+        >
+    </div>
     
     </header>
 
