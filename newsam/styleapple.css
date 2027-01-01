@@ -1,0 +1,394 @@
+/* =========================================
+   1. APPLE TV+ THEME VARIABLES & RESET
+   ========================================= */
+:root {
+    --bg-canvas: #000000;
+    --bg-elevated: #141416;
+    --bg-glass: rgba(28, 28, 30, 0.72);
+    --bg-glass-hover: rgba(44, 44, 46, 0.85);
+    --text-primary: #f5f5f7;
+    --text-secondary: #86868b;
+    --accent-blue: #0a84ff;
+    --border-hairline: rgba(255, 255, 255, 0.12);
+    --border-highlight: rgba(255, 255, 255, 0.45);
+    --shadow-card: 0 12px 32px rgba(0, 0, 0, 0.75);
+    --shadow-hover: 0 22px 48px rgba(0, 0, 0, 0.92), 0 0 0 1.5px rgba(255, 255, 255, 0.55);
+    --radius-pill: 999px;
+    --radius-card: 14px;
+    --radius-player: 20px;
+    --apple-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    line-height: 1.45;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* =========================================
+   2. FLOATING GLASS NAVBAR (index.html)
+   ========================================= */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 0.95rem 4.5%;
+    background: rgba(10, 10, 12, 0.75);
+    backdrop-filter: saturate(180%) blur(24px);
+    -webkit-backdrop-filter: saturate(180%) blur(24px);
+    border-bottom: 1px solid var(--border-hairline);
+}
+
+.navbar .logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    color: var(--text-primary);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    transition: opacity 0.2s ease;
+}
+
+.navbar .logo::after {
+    content: "tv";
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    background: var(--text-primary);
+    color: #000000;
+    padding: 0.1rem 0.42rem;
+    border-radius: 5px;
+    margin-left: 2px;
+}
+
+.navbar .logo:hover {
+    opacity: 0.85;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    background: var(--bg-glass);
+    padding: 0.3rem;
+    border-radius: var(--radius-pill);
+    border: 1px solid var(--border-hairline);
+}
+
+.nav-links a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-size: 0.88rem;
+    font-weight: 600;
+    padding: 0.42rem 0.95rem;
+    border-radius: var(--radius-pill);
+    transition: all 0.25s var(--apple-ease);
+}
+
+.nav-links a:hover {
+    color: #000000;
+    background-color: var(--text-primary);
+}
+
+/* =========================================
+   3. MAIN CONTENT & SECTION HEADINGS (#app)
+   ========================================= */
+#app {
+    max-width: 1560px;
+    margin: 0 auto;
+    padding: 2rem 4.5% 5rem;
+}
+
+#app > h2 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--text-primary);
+    margin: 2.25rem 0 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+#app > h2:first-child {
+    margin-top: 0.25rem;
+}
+
+/* =========================================
+   4. APPLE TV SHELF GRID & CARDS (.grid, .card)
+   ========================================= */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
+    gap: 1.4rem;
+    margin-bottom: 2.75rem;
+}
+
+.card {
+    position: relative;
+    background-color: var(--bg-elevated);
+    border-radius: var(--radius-card);
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: var(--shadow-card);
+    border: 1px solid var(--border-hairline);
+    transition: transform 0.35s var(--apple-ease), box-shadow 0.35s var(--apple-ease), border-color 0.35s var(--apple-ease);
+}
+
+/* Subtle Apple TV focus-ring & elevation on hover */
+.card:hover {
+    transform: scale(1.045) translateY(-4px);
+    box-shadow: var(--shadow-hover);
+    border-color: var(--border-highlight);
+    z-index: 2;
+}
+
+.card img {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    display: block;
+    background-color: #1c1c1e;
+    transition: filter 0.35s var(--apple-ease);
+}
+
+.card:hover img {
+    filter: brightness(1.06);
+}
+
+/* Bottom gradient overlay for sleek title presentation */
+.card p {
+    position: absolute;
+    inset: auto 0 0 0;
+    padding: 2.2rem 0.85rem 0.8rem;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.92) 0%, rgba(0, 0, 0, 0.65) 55%, transparent 100%);
+    font-size: 0.92rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: var(--text-primary);
+    text-align: left;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* =========================================
+   5. SERIES DETAIL VIEW (Back Button & Controls)
+   ========================================= */
+#app > button[onclick="showSeries()"] {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: var(--bg-glass);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    color: var(--text-primary);
+    border: 1px solid var(--border-hairline);
+    padding: 0.55rem 1.15rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    border-radius: var(--radius-pill);
+    cursor: pointer;
+    margin-bottom: 1rem;
+    transition: all 0.25s var(--apple-ease);
+}
+
+#app > button[onclick="showSeries()"]:hover {
+    background-color: var(--text-primary);
+    color: #000000;
+    transform: scale(1.03);
+}
+
+.controls {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    background: var(--bg-glass);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid var(--border-hairline);
+    padding: 0.5rem 0.65rem 0.5rem 1rem;
+    border-radius: var(--radius-pill);
+    margin: 0 0.75rem 1.5rem 0;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+.controls select {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: var(--text-primary);
+    border: 1px solid transparent;
+    padding: 0.38rem 0.85rem;
+    border-radius: var(--radius-pill);
+    font-size: 0.88rem;
+    font-weight: 600;
+    cursor: pointer;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+.controls select:hover,
+.controls select:focus {
+    background-color: rgba(255, 255, 255, 0.18);
+    border-color: var(--border-highlight);
+}
+
+.controls select option {
+    background-color: #1c1c1e;
+    color: var(--text-primary);
+}
+
+/* =========================================
+   6. EPISODE SHELF (#episodes, .episode-grid)
+   ========================================= */
+#episodes {
+    margin-bottom: 2.25rem;
+}
+
+.episode-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(155px, 1fr));
+    gap: 0.9rem;
+    max-height: 360px;
+    overflow-y: auto;
+    padding: 1.15rem;
+    background: var(--bg-elevated);
+    border: 1px solid var(--border-hairline);
+    border-radius: var(--radius-player);
+}
+
+.episode-grid::-webkit-scrollbar {
+    width: 6px;
+}
+
+.episode-grid::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.episode-grid::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: var(--radius-pill);
+}
+
+.episode-grid::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.4);
+}
+
+.ep-btn {
+    background-color: #1c1c1e;
+    border: 1px solid var(--border-hairline);
+    border-radius: var(--radius-card);
+    padding: 0.55rem;
+    text-align: center;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    transition: all 0.25s var(--apple-ease);
+}
+
+.ep-btn img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.ep-btn:hover {
+    color: var(--text-primary);
+    background-color: #2c2c2e;
+    border-color: var(--border-highlight);
+    transform: translateY(-2px);
+}
+
+/* Apple TV signature crisp white active pill/card */
+.ep-btn.active {
+    background-color: var(--text-primary);
+    border-color: var(--text-primary);
+    color: #000000;
+    box-shadow: 0 8px 24px rgba(255, 255, 255, 0.2);
+}
+
+/* =========================================
+   7. CINEMA THEATER PLAYER (#player)
+   ========================================= */
+#player {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    aspect-ratio: 16 / 9;
+    background-color: #000000;
+    border-radius: var(--radius-player);
+    overflow: hidden;
+    border: 1px solid var(--border-hairline);
+    box-shadow: 0 28px 70px rgba(0, 0, 0, 0.95);
+}
+
+#player iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}
+
+/* =========================================
+   8. RESPONSIVE BREAKPOINTS
+   ========================================= */
+@media (max-width: 768px) {
+    .navbar {
+        justify-content: center;
+        padding: 0.85rem 4%;
+    }
+
+    #app {
+        padding: 1.5rem 4% 3.5rem;
+    }
+
+    .grid {
+        grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+        gap: 1rem;
+    }
+
+    .controls {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 0.75rem;
+    }
+
+    .episode-grid {
+        grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+        max-height: 280px;
+        border-radius: var(--radius-card);
+    }
+
+    #player {
+        border-radius: var(--radius-card);
+    }
+}
