@@ -1,20 +1,20 @@
 /* ==========================================
-   SAMFLIX CINEMA NEXUS — DAYLIGHT STUDIO EDITION
-   SERIES EDITION (LIGHT THEME)
+   SAMFLIX CINEMA NEXUS — TWILIGHT SLATE EDITION
+   SERIES EDITION (BALANCED MID-TONE THEME)
 ========================================== */
 
 :root {
-    --bg-canvas: #f3f5fa;
-    --bg-card: #ffffff;
-    --bg-soft: #e9edf5;
-    --ink-primary: #0f172a;
-    --ink-secondary: #475569;
-    --accent: #e11d48;
-    --accent-secondary: #4f46e5;
-    --accent-glow: rgba(225, 29, 72, 0.25);
-    --border-light: rgba(15, 23, 42, 0.08);
-    --shadow-card: 0 8px 24px rgba(15, 23, 42, 0.06);
-    --shadow-hover: 0 18px 36px rgba(15, 23, 42, 0.14);
+    --bg-canvas: #222736;
+    --bg-card: #2c3347;
+    --bg-elevated: #363f57;
+    --ink-primary: #eef2f9;
+    --ink-secondary: #b4bed2;
+    --accent: #fb7185;
+    --accent-secondary: #6366f1;
+    --accent-glow: rgba(251, 113, 133, 0.3);
+    --border-soft: rgba(255, 255, 255, 0.1);
+    --shadow-card: 0 8px 22px rgba(10, 14, 24, 0.25);
+    --shadow-hover: 0 16px 34px rgba(10, 14, 24, 0.4);
 }
 
 * {
@@ -32,8 +32,8 @@ body {
     color: var(--ink-primary);
     background-color: var(--bg-canvas);
     background-image:
-        radial-gradient(circle at 10% 0%, rgba(225, 29, 72, 0.07) 0%, transparent 40%),
-        radial-gradient(circle at 90% 10%, rgba(79, 70, 229, 0.08) 0%, transparent 45%);
+        radial-gradient(circle at 12% 0%, rgba(251, 113, 133, 0.12) 0%, transparent 42%),
+        radial-gradient(circle at 88% 12%, rgba(99, 102, 241, 0.14) 0%, transparent 45%);
     background-attachment: fixed;
     min-height: 100vh;
     overflow-x: hidden;
@@ -48,7 +48,7 @@ body::before {
     inset: 0;
     z-index: -1;
     pointer-events: none;
-    background-image: radial-gradient(rgba(15, 23, 42, 0.06) 1px, transparent 1px);
+    background-image: radial-gradient(rgba(255, 255, 255, 0.055) 1px, transparent 1px);
     background-size: 26px 26px;
 }
 
@@ -82,11 +82,11 @@ body::before {
     position: sticky;
     top: 0;
     z-index: 1000;
-    background: rgba(255, 255, 255, 0.85);
+    background: rgba(34, 39, 54, 0.85);
     backdrop-filter: blur(18px);
     -webkit-backdrop-filter: blur(18px);
-    border-bottom: 1px solid var(--border-light);
-    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+    border-bottom: 1px solid var(--border-soft);
+    box-shadow: 0 4px 20px rgba(10, 14, 24, 0.22);
 }
 
 .logo {
@@ -94,7 +94,7 @@ body::before {
     font-weight: 900;
     letter-spacing: -1px;
     text-transform: uppercase;
-    background: linear-gradient(120deg, var(--accent) 0%, var(--accent-secondary) 100%);
+    background: linear-gradient(120deg, #fda4af 0%, #a5b4fc 100%);
     background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -105,7 +105,7 @@ body::before {
 
 .logo:hover {
     transform: scale(1.03);
-    filter: drop-shadow(0 4px 12px rgba(225, 29, 72, 0.25));
+    filter: drop-shadow(0 4px 14px rgba(251, 113, 133, 0.35));
 }
 
 /* ==========================================
@@ -132,11 +132,11 @@ body::before {
     color: var(--ink-primary);
     text-decoration: none;
     border-radius: 999px;
-    border: 1px solid rgba(15, 23, 42, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.14);
     font-size: 14px;
     font-weight: 700;
     letter-spacing: 0.2px;
-    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+    box-shadow: 0 3px 10px rgba(10, 14, 24, 0.18);
     transition:
         transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
         color 0.25s ease,
@@ -187,7 +187,7 @@ h1 {
     font-size: 24px;
     font-weight: 800;
     color: var(--ink-primary);
-    background: linear-gradient(90deg, rgba(225, 29, 72, 0.09) 0%, rgba(255, 255, 255, 0) 70%);
+    background: linear-gradient(90deg, rgba(251, 113, 133, 0.14) 0%, rgba(44, 51, 71, 0) 70%);
     border-left: 5px solid var(--accent);
     border-radius: 0 12px 12px 0;
 }
@@ -214,7 +214,7 @@ h1 {
     font-weight: 700;
     color: var(--ink-primary);
     background: var(--bg-card);
-    border: 1px solid var(--border-light);
+    border: 1px solid var(--border-soft);
     border-radius: 16px;
     padding-bottom: 12px;
     box-shadow: var(--shadow-card);
@@ -222,6 +222,7 @@ h1 {
         transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
         border-color 0.35s ease,
         box-shadow 0.35s ease,
+        background-color 0.25s ease,
         color 0.25s ease;
     animation: cardFadeUp 0.45s ease both;
 }
@@ -233,14 +234,15 @@ h1 {
     height: auto;
     object-fit: cover;
     margin-bottom: 10px;
-    border-bottom: 1px solid var(--border-light);
+    border-bottom: 1px solid var(--border-soft);
     transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), filter 0.35s ease;
 }
 
 .card:hover {
     transform: translateY(-8px) scale(1.025);
+    background: var(--bg-elevated);
     border-color: var(--accent);
-    color: var(--accent);
+    color: #fda4af;
     box-shadow: var(--shadow-hover);
 }
 
@@ -258,9 +260,9 @@ h1 {
     margin: 24px auto;
     padding: 18px;
     background: var(--bg-card);
-    border: 1px solid var(--border-light);
+    border: 1px solid var(--border-soft);
     border-radius: 22px;
-    box-shadow: 0 20px 50px rgba(15, 23, 42, 0.1);
+    box-shadow: 0 20px 45px rgba(10, 14, 24, 0.32);
 }
 
 video,
@@ -272,8 +274,8 @@ iframe {
     max-height: 75vh;
     border: none;
     border-radius: 14px;
-    background: #090b10;
-    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.18);
+    background: #141824;
+    box-shadow: 0 8px 25px rgba(10, 14, 24, 0.35);
 }
 
 /* ==========================================
@@ -289,7 +291,7 @@ iframe {
     flex-wrap: wrap;
     gap: 12px;
     background: var(--bg-card);
-    border: 1px solid var(--border-light);
+    border: 1px solid var(--border-soft);
     border-radius: 16px;
     box-shadow: var(--shadow-card);
 }
@@ -297,9 +299,9 @@ iframe {
 .controls select,
 select {
     padding: 10px 16px;
-    background: var(--bg-canvas);
+    background: var(--bg-elevated);
     color: var(--ink-primary);
-    border: 1px solid rgba(15, 23, 42, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.16);
     border-radius: 10px;
     font-size: 14px;
     font-weight: 700;
@@ -312,7 +314,7 @@ select {
 select:hover,
 select:focus {
     border-color: var(--accent-secondary);
-    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.22);
 }
 
 /* GENERAL BUTTONS */
@@ -320,8 +322,8 @@ select:focus {
 button {
     padding: 10px 18px;
     color: var(--ink-primary);
-    background: var(--bg-canvas);
-    border: 1px solid rgba(15, 23, 42, 0.14);
+    background: var(--bg-elevated);
+    border: 1px solid rgba(255, 255, 255, 0.15);
     border-radius: 10px;
     font-size: 14px;
     font-weight: 700;
@@ -361,21 +363,21 @@ button:active {
     color: var(--ink-primary);
     padding: 12px 10px;
     border-radius: 12px;
-    border: 1px solid var(--border-light);
+    border: 1px solid var(--border-soft);
     cursor: pointer;
     text-align: center;
     font-size: 13px;
     font-weight: 700;
-    box-shadow: 0 3px 10px rgba(15, 23, 42, 0.04);
+    box-shadow: 0 4px 12px rgba(10, 14, 24, 0.18);
     transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .ep-btn:hover {
-    background: #ffffff;
-    border-color: var(--accent-secondary);
-    color: var(--accent-secondary);
+    background: var(--bg-elevated);
+    border-color: #818cf8;
+    color: #c7d2fe;
     transform: translateY(-3px);
-    box-shadow: 0 10px 20px rgba(79, 70, 229, 0.14);
+    box-shadow: 0 10px 20px rgba(99, 102, 241, 0.22);
 }
 
 .ep-btn.active {
@@ -410,10 +412,9 @@ button:active {
     }
     to {
         opacity: 1;
-        transform: translateY(0);
-    }
+transform: translateY(0);
 }
-
+}
 /* ==========================================
 TABLET RESPONSIVE
 ========================================== */
