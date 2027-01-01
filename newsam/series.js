@@ -95,7 +95,7 @@ let seriesList = [
         tmdb_id: "224263",
         seasons: [
             { season: 1, episodes: 10 },
-          { season: 1, episodes: 8 }
+          { season: 2, episodes: 8 }
         ]
     },
 
@@ -210,7 +210,7 @@ let seriesList = [
         tmdb_id: "157219",
         seasons: [
                 { season: 1, episodes: 8 },
-                { season: 8, episodes: 8 }
+                { season: 2, episodes: 8 }
              ]
     },
 
@@ -531,7 +531,7 @@ let seriesList = [
         img: "https://www.themoviedb.org/t/p/w600_and_h900_face/1awMFhtgWiucCJyCVkgbyJjfnJH.jpg",
         tmdb_id: "94997",
         seasons: [
-            { season: 0, episodes: 73 },
+            
             { season: 1, episodes: 10 },
             { season: 2, episodes: 8 },
             { season: 3, episodes: 8 }
@@ -602,7 +602,7 @@ let seriesList = [
         img: "https://www.themoviedb.org/t/p/w600_and_h900_face/u3oInkxcnNV2pZQbkFY3ovHYExR.jpg",
         tmdb_id: "44217",
         seasons: [
-            { season: 0, episodes: 31 },
+            
             { season: 1, episodes: 9 },
             { season: 2, episodes: 10 },
             { season: 3, episodes: 10 },
@@ -668,7 +668,7 @@ let seriesList = [
         seasons: [
             { season: 1, episodes: 10 },
             
-            { season: 2, episodes: 1 }
+            { season: 2, episodes: 10 }
         ]
     },
 
@@ -772,8 +772,8 @@ let seriesList = [
         tmdb_id: "84105",
         seasons: [
                 { season: 1, episodes: 9 },
-          { season: 1, episodes: 10 },
-          { season: 1, episodes: 10 }
+          { season: 2, episodes: 10 },
+          { season: 3, episodes: 10 }
              ]
     },
 
