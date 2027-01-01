@@ -90,22 +90,48 @@ function showSeries() {
 }
 
 */
-/* HOME  new with categories*/
-function showSeries() {
-    const categories = [...new Set(seriesList.map(s => s.category))];
+/* SEARCH HANDLER */
+function handleSearch(query) {
+    showSeries(query);
+}
 
+/* HOME WITH CATEGORIES & LIVE SEARCH */
+function showSeries(filter = "") {
+    const query = filter.trim().toLowerCase();
+
+    // Clear input when returning via "Back" button
+    if (!query) {
+        const searchEl = document.getElementById("searchInput");
+        if (searchEl && searchEl.value !== "") searchEl.value = "";
+    }
+
+    const filteredList = query
+        ? seriesList.filter(s =>
+            s.title.toLowerCase().includes(query) ||
+            (s.category && s.category.toLowerCase().includes(query))
+          )
+        : seriesList;
+
+    if (filteredList.length === 0) {
+        document.getElementById("app").innerHTML = `
+            <p class="no-results">No series found matching "${filter}".</p>
+        `;
+        return;
+    }
+
+    const categories = [...new Set(filteredList.map(s => s.category))];
     let html = "";
 
     categories.forEach(cat => {
         html += `<h2>${cat}</h2>`;
         html += `<div class="grid">`;
 
-        seriesList
+        filteredList
             .filter(s => s.category === cat)
             .forEach(s => {
                 html += `
                     <div class="card" onclick="openSeries('${s.id}')">
-                        <img src="${s.img}">
+                        <img src="${s.img}" alt="${s.title}">
                         <p>${s.title}</p>
                     </div>
                 `;
@@ -116,7 +142,6 @@ function showSeries() {
 
     document.getElementById("app").innerHTML = html;
 }
-
 
 /* OPEN SERIES */
 function openSeries(id) {
