@@ -4,6 +4,20 @@
 ========================================== */
 
 :root {
+    --void: #07070b;
+    --panel: #101018;
+    --panel-elevated: #161622;
+    --red: #ff2348;
+    --red-dark: #c91433;
+    --purple: #8b5cf6;
+    --cyan: #35e5ff;
+    --white: #f7f4ff;
+    --muted: #8e8ea0;
+    --border-subtle: rgba(255, 255, 255, 0.08);
+    --radius-sm: 8px;
+    --radius-md: 14px;
+    --radius-lg: 18px;
+    --ease-smooth: cubic-bezier(0.2, 0.8, 0.2, 1);
     --bg-canvas: #222736;
     --bg-card: #2c3347;
     --bg-elevated: #363f57;
